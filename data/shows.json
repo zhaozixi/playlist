@@ -209,6 +209,32 @@
    "is_new": false
   },
   {
+   "id": "525600",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "中文原创音乐剧《灵魂摆渡之永生》",
+   "venue": "上海大剧院(南京东路街道人民大道300号(近人民广场))",
+   "shop": "上海大剧院-大剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2027.03.05 - 03.07",
+   "date": "2027-03-05",
+   "date_end": "2027-03-07",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01b6bzFbQzDxH0gnh0_!!2251059038.jpg",
+   "price": "180-880",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525600",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525600"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "is_new": false
+  },
+  {
    "id": "467399",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -495,6 +521,32 @@
    "is_new": false
   },
   {
+   "id": "511881",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "英文原版话剧《肖申克的救赎》",
+   "venue": "美琪大戏院(石门二路街道江宁路66号(近奉贤路))",
+   "shop": "美琪大戏院",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.15 - 12.20",
+   "date": "2026-12-15",
+   "date_end": "2026-12-20",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01S5xavXFKx8I0gnh0_!!2251059038.jpg",
+   "price": "280-1080",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/511881",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/511881"
+    }
+   ],
+   "first_seen": "2026-10-10",
+   "is_new": false
+  },
+  {
    "id": "451677",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -515,6 +567,32 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/451677"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
+   "id": "311602",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "音乐剧《时光代理人》",
+   "venue": "上海•时光剧场•大世界2楼E厅(上海市黄浦区西藏南路1号（大世界2楼E厅）)",
+   "shop": "【时光剧场】音乐剧《时光代理人》",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.18 - 2027.01.30",
+   "date": "2026-12-18",
+   "date_end": "2027-01-30",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01tSZwaK2GdSWpjkruA_!!2251059038.jpg",
+   "price": "299-499",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/311602",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/311602"
     }
    ],
    "first_seen": "2026-09-29",
@@ -547,32 +625,6 @@
    "is_new": false
   },
   {
-   "id": "511881",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "英文原版话剧《肖申克的救赎》",
-   "venue": "美琪大戏院(石门二路街道江宁路66号(近奉贤路))",
-   "shop": "美琪大戏院",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.15 - 12.20",
-   "date": "2026-12-15",
-   "date_end": "2026-12-20",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01S5xavXFKx8I0gnh0_!!2251059038.jpg",
-   "price": "280-1080",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/511881",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/511881"
-    }
-   ],
-   "first_seen": "2026-10-10",
-   "is_new": false
-  },
-  {
    "id": "502260",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -602,7 +654,7 @@
    "id": "452968",
    "source": "格瓦拉",
    "kind": "话剧",
-   "title": "【魔都必打卡|五周年庆】四周年狂欢5折起！开心麻花喜剪吹沉浸剧场《疯狂理发店》",
+   "title": "【魔都必打卡|圣诞跨年侦探局|百老汇经典】开心麻花喜剪吹沉浸剧场《疯狂理发店》",
    "venue": "疯狂理发店-开心麻花喜剪吹沉浸剧场(瑞虹路188号5层503室)",
    "shop": "疯狂理发店-开心麻花喜剪吹沉浸剧场",
    "city": "上海",
@@ -611,7 +663,7 @@
    "date": "2026-12-18",
    "date_end": "2027-01-03",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN01TIrTY0KoJtE24P50_!!2251059038.jpg",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01Qd4d5rYLJfG24P50_!!2251059038.jpg",
    "price": "180-520",
    "tags": [],
    "url": "https://show.maoyan.com/detail/452968",
@@ -703,26 +755,26 @@
    "is_new": false
   },
   {
-   "id": "410371",
+   "id": "381120",
    "source": "格瓦拉",
    "kind": "音乐剧",
-   "title": "沉浸式原创音乐剧《雕像》",
-   "venue": "星空间1794号·临窗小剧场(上海市黄浦区九江路663号一楼)",
-   "shop": "星空间1794号·临窗小剧场",
+   "title": "环境式驻演原创音乐剧《辛吉路的画材店》",
+   "venue": "原创音乐剧《辛吉路的画材店》(汉口路650号亚洲大厦4楼星空间2号好好有戏剧场)",
+   "shop": "原创音乐剧《辛吉路的画材店》",
    "city": "上海",
    "city_id": 1,
-   "date_text": "2026.12.16 - 2027.01.31",
+   "date_text": "2026.12.16 - 2027.01.24",
    "date": "2026-12-16",
-   "date_end": "2027-01-31",
+   "date_end": "2027-01-24",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01cV7J15f1c6G24P50_!!2251059038.jpg",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01YdsTwDuHvsD24P50_!!2251059038.jpg",
    "price": "199-399",
    "tags": [],
-   "url": "https://show.maoyan.com/detail/410371",
+   "url": "https://show.maoyan.com/detail/381120",
    "links": [
     {
      "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/410371"
+     "url": "https://show.maoyan.com/detail/381120"
     }
    ],
    "first_seen": "2026-09-29",
@@ -781,26 +833,26 @@
    "is_new": false
   },
   {
-   "id": "381120",
+   "id": "410371",
    "source": "格瓦拉",
    "kind": "音乐剧",
-   "title": "环境式驻演原创音乐剧《辛吉路的画材店》",
-   "venue": "原创音乐剧《辛吉路的画材店》(汉口路650号亚洲大厦4楼星空间2号好好有戏剧场)",
-   "shop": "原创音乐剧《辛吉路的画材店》",
+   "title": "沉浸式原创音乐剧《雕像》",
+   "venue": "星空间1794号·临窗小剧场(上海市黄浦区九江路663号一楼)",
+   "shop": "星空间1794号·临窗小剧场",
    "city": "上海",
    "city_id": 1,
-   "date_text": "2026.12.16 - 2027.01.24",
+   "date_text": "2026.12.16 - 2027.01.31",
    "date": "2026-12-16",
-   "date_end": "2027-01-24",
+   "date_end": "2027-01-31",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01YdsTwDuHvsD24P50_!!2251059038.jpg",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01cV7J15f1c6G24P50_!!2251059038.jpg",
    "price": "199-399",
    "tags": [],
-   "url": "https://show.maoyan.com/detail/381120",
+   "url": "https://show.maoyan.com/detail/410371",
    "links": [
     {
      "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/381120"
+     "url": "https://show.maoyan.com/detail/410371"
     }
    ],
    "first_seen": "2026-09-29",
@@ -1122,7 +1174,7 @@
    "id": "452967",
    "source": "格瓦拉",
    "kind": "话剧",
-   "title": "【颜值剧场|周末好去处】开心麻花超养眼爆笑喜剧《空降未婚妻》",
+   "title": "【双旦必看·高颜值欢乐一聚】开心麻花超养眼爆笑喜剧《空降未婚妻》",
    "venue": "开心麻花L空间(翔殷路1099号合生汇综合广场B1城市集市)",
    "shop": "开心麻花L空间",
    "city": "上海",
@@ -1145,29 +1197,29 @@
    "is_new": false
   },
   {
-   "id": "522131",
+   "id": "238668",
    "source": "格瓦拉",
    "kind": "话剧",
-   "title": "刘晓庆主演传奇话剧《武则天》十周年纪念版",
-   "venue": "上海保利云间剧院(人民南路6弄69号-1,地铁9号线醉白池2号出口)",
-   "shop": "上海保利云间剧院",
+   "title": "《破笼之宴》2.0重磅回归——大型沉浸式戏剧《新世界庄园》6小时全新晚宴版",
+   "venue": "大型沉浸式戏剧-《新世界庄园》(车亭公路211号)",
+   "shop": "大型沉浸式戏剧-《新世界庄园》",
    "city": "上海",
    "city_id": 1,
-   "date_text": "2027.01.16 / 01.17",
-   "date": "2027-01-16",
-   "date_end": "2027-01-17",
+   "date_text": "2026.12.19 - 2027.01.02",
+   "date": "2026-12-19",
+   "date_end": "2027-01-02",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN018CjtjNfqnID0gnh0_!!2251059038.png",
-   "price": "180-1080",
+   "poster": "https://p0.meituan.net/myvideodistribute/944b36677e9d0ae2b0c7a7938dd76c4d111244.jpg",
+   "price": "888",
    "tags": [],
-   "url": "https://show.maoyan.com/detail/522131",
+   "url": "https://show.maoyan.com/detail/238668",
    "links": [
     {
      "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/522131"
+     "url": "https://show.maoyan.com/detail/238668"
     }
    ],
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-09-29",
    "is_new": false
   },
   {
@@ -1249,32 +1301,6 @@
    "is_new": false
   },
   {
-   "id": "238668",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "《破笼之宴》2.0重磅回归——大型沉浸式戏剧《新世界庄园》6小时全新晚宴版",
-   "venue": "大型沉浸式戏剧-《新世界庄园》(车亭公路211号)",
-   "shop": "大型沉浸式戏剧-《新世界庄园》",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.19 - 2027.01.02",
-   "date": "2026-12-19",
-   "date_end": "2027-01-02",
-   "status": "在售中",
-   "poster": "https://p0.meituan.net/myvideodistribute/944b36677e9d0ae2b0c7a7938dd76c4d111244.jpg",
-   "price": "888",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/238668",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/238668"
-    }
-   ],
-   "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
    "id": "512230",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -1321,32 +1347,6 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/494055"
-    }
-   ],
-   "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
-   "id": "311602",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "音乐剧《时光代理人》",
-   "venue": "上海•时光剧场•大世界2楼E厅(上海市黄浦区西藏南路1号（大世界2楼E厅）)",
-   "shop": "【时光剧场】音乐剧《时光代理人》",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.18 - 2027.01.30",
-   "date": "2026-12-18",
-   "date_end": "2027-01-30",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01tSZwaK2GdSWpjkruA_!!2251059038.jpg",
-   "price": "299-499",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/311602",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/311602"
     }
    ],
    "first_seen": "2026-09-29",
@@ -1454,6 +1454,58 @@
     }
    ],
    "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
+   "id": "522131",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "刘晓庆主演传奇话剧《武则天》十周年纪念版",
+   "venue": "上海保利云间剧院(人民南路6弄69号-1,地铁9号线醉白池2号出口)",
+   "shop": "上海保利云间剧院",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2027.01.16 / 01.17",
+   "date": "2027-01-16",
+   "date_end": "2027-01-17",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN018CjtjNfqnID0gnh0_!!2251059038.png",
+   "price": "180-1080",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/522131",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/522131"
+    }
+   ],
+   "first_seen": "2026-11-27",
+   "is_new": false
+  },
+  {
+   "id": "514322",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "法语音乐剧《茶花女》",
+   "venue": "上海文化广场(复兴中路 597号)",
+   "shop": "上海文化广场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.24 - 12.26",
+   "date": "2026-12-24",
+   "date_end": "2026-12-26",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN01HQEJrdzYznF0gnh0_!!2251059038.jpg",
+   "price": "80-1080",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/514322",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/514322"
+    }
+   ],
+   "first_seen": "2026-10-21",
    "is_new": false
   },
   {
@@ -1587,32 +1639,6 @@
    "is_new": false
   },
   {
-   "id": "514322",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "法语音乐剧《茶花女》",
-   "venue": "上海文化广场(复兴中路 597号)",
-   "shop": "上海文化广场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.24 - 12.26",
-   "date": "2026-12-24",
-   "date_end": "2026-12-26",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN01HQEJrdzYznF0gnh0_!!2251059038.jpg",
-   "price": "80-1080",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/514322",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/514322"
-    }
-   ],
-   "first_seen": "2026-10-21",
-   "is_new": false
-  },
-  {
    "id": "493664",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -1691,32 +1717,6 @@
    "is_new": false
   },
   {
-   "id": "520439",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "环境式驻演音乐剧《永夜》",
-   "venue": "星空间57号·皆大欢戏小剧场(上海市黄浦区汉口路650号11楼)",
-   "shop": "星空间57号·皆大欢戏小剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.24 - 2027.02.01",
-   "date": "2026-12-24",
-   "date_end": "2027-02-01",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01fT2bwoL20ID24P50_!!2251059038.jpg",
-   "price": "199-399",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/520439",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/520439"
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
    "id": "512520",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -1763,6 +1763,32 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/509552"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
+   "id": "501018",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "K11爆款话剧｜沉浸式悬疑推理《致命发布会》高口碑｜一对一审讯｜全员互动｜高能反转｜亲自上台调查",
+   "venue": "上海K11购物艺术中心 @喜剧玩家(上海K11购物艺术中心 上海市黄浦区淮海中路300号B3层 The Basement)",
+   "shop": "上海K11购物艺术中心 @喜剧玩家",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.15 - 2027.01.03",
+   "date": "2026-12-15",
+   "date_end": "2027-01-03",
+   "status": "在售中",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429589a494e324ea9ea40aa34ff86fce9a26.png?imageMogr2/thumbnail/847x1129%3E",
+   "price": "29.9-768",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/501018",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/501018"
     }
    ],
    "first_seen": "2026-09-29",
@@ -1847,6 +1873,58 @@
    "is_new": false
   },
   {
+   "id": "520439",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "环境式驻演音乐剧《永夜》",
+   "venue": "星空间57号·皆大欢戏小剧场(上海市黄浦区汉口路650号11楼)",
+   "shop": "星空间57号·皆大欢戏小剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.24 - 2027.02.01",
+   "date": "2026-12-24",
+   "date_end": "2027-02-01",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01fT2bwoL20ID24P50_!!2251059038.jpg",
+   "price": "199-399",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/520439",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/520439"
+    }
+   ],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "id": "512751",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "开心麻花王牌喜剧《乌龙山伯爵》",
+   "venue": "YOUNG剧场·主剧场(上海市杨浦区控江路1155号)",
+   "shop": "YOUNG剧场·主剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.18 - 12.20",
+   "date": "2026-12-18",
+   "date_end": "2026-12-20",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01Pc1f2jt79bC0gnh0_!!2251059038.png",
+   "price": "100-580",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/512751",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/512751"
+    }
+   ],
+   "first_seen": "2026-10-14",
+   "is_new": false
+  },
+  {
    "id": "501726",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -1867,32 +1945,6 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/501726"
-    }
-   ],
-   "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
-   "id": "501018",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "K11爆款话剧｜沉浸式悬疑推理《致命发布会》高口碑｜一对一审讯｜全员互动｜高能反转｜亲自上台调查",
-   "venue": "上海K11购物艺术中心 @喜剧玩家(上海K11购物艺术中心 上海市黄浦区淮海中路300号B3层 The Basement)",
-   "shop": "上海K11购物艺术中心 @喜剧玩家",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.15 - 2027.01.03",
-   "date": "2026-12-15",
-   "date_end": "2027-01-03",
-   "status": "在售中",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429589a494e324ea9ea40aa34ff86fce9a26.png?imageMogr2/thumbnail/847x1129%3E",
-   "price": "29.9-768",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/501018",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/501018"
     }
    ],
    "first_seen": "2026-09-29",
@@ -1925,55 +1977,29 @@
    "is_new": false
   },
   {
-   "id": "513409",
+   "id": "521769",
    "source": "格瓦拉",
    "kind": "话剧",
-   "title": "英国经典闹剧《演砸了》十周年纪念",
-   "venue": "茉莉花剧场(黄浦区北海路247号)",
-   "shop": "茉莉花剧场",
+   "title": "开心麻花沉浸式互动悬疑喜剧《庄园疯人夜》",
+   "venue": "开心麻花大三角剧场(上海市徐汇区龙腾大道2266号Gate M西岸梦中心7栋3楼)",
+   "shop": "开心麻花大三角剧场",
    "city": "上海",
    "city_id": 1,
    "date_text": "2026.12.24 - 2027.01.03",
    "date": "2026-12-24",
    "date_end": "2027-01-03",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN019naFg7VPu7B1rgoB_!!2251059038.jpg",
-   "price": "80-580",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01AhJP1CJ4FhG24P50_!!2251059038.jpg",
+   "price": "180-480",
    "tags": [],
-   "url": "https://show.maoyan.com/detail/513409",
+   "url": "https://show.maoyan.com/detail/521769",
    "links": [
     {
      "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/513409"
+     "url": "https://show.maoyan.com/detail/521769"
     }
    ],
-   "first_seen": "2026-10-22",
-   "is_new": false
-  },
-  {
-   "id": "512751",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "开心麻花王牌喜剧《乌龙山伯爵》",
-   "venue": "YOUNG剧场·主剧场(上海市杨浦区控江路1155号)",
-   "shop": "YOUNG剧场·主剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.18 - 12.20",
-   "date": "2026-12-18",
-   "date_end": "2026-12-20",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01Pc1f2jt79bC0gnh0_!!2251059038.png",
-   "price": "100-580",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/512751",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/512751"
-    }
-   ],
-   "first_seen": "2026-10-14",
+   "first_seen": "2026-11-26",
    "is_new": false
   },
   {
@@ -1997,6 +2023,32 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/489478"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
+   "id": "391978",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "沉浸式惊悚悬疑音乐剧《幽灵》",
+   "venue": "沉浸式惊悚悬疑音乐剧《幽灵》(九江路663号亚洲大厦1楼.星空间168号·谜剧场)",
+   "shop": "沉浸式惊悚悬疑音乐剧《幽灵》",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.17 - 2027.01.31",
+   "date": "2026-12-17",
+   "date_end": "2027-01-31",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN01IjJU072GdSgOGw0S1_!!2251059038.png",
+   "price": "199-399",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/391978",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/391978"
     }
    ],
    "first_seen": "2026-09-29",
@@ -2055,32 +2107,6 @@
    "is_new": false
   },
   {
-   "id": "391978",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "沉浸式惊悚悬疑音乐剧《幽灵》",
-   "venue": "沉浸式惊悚悬疑音乐剧《幽灵》(九江路663号亚洲大厦1楼.星空间168号·谜剧场)",
-   "shop": "沉浸式惊悚悬疑音乐剧《幽灵》",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.17 - 2027.01.03",
-   "date": "2026-12-17",
-   "date_end": "2027-01-03",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN01IjJU072GdSgOGw0S1_!!2251059038.png",
-   "price": "199-399",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/391978",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/391978"
-    }
-   ],
-   "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
    "id": "381399",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -2104,32 +2130,6 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "id": "521769",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "开心麻花沉浸式互动悬疑喜剧《庄园疯人夜》",
-   "venue": "开心麻花大三角剧场(上海市徐汇区龙腾大道2266号Gate M西岸梦中心7栋3楼)",
-   "shop": "开心麻花大三角剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.24 - 2027.01.03",
-   "date": "2026-12-24",
-   "date_end": "2027-01-03",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01AhJP1CJ4FhG24P50_!!2251059038.jpg",
-   "price": "180-480",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/521769",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/521769"
-    }
-   ],
-   "first_seen": "2026-11-26",
    "is_new": false
   },
   {
@@ -2159,6 +2159,32 @@
    "is_new": false
   },
   {
+   "id": "516190",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "音乐剧《潜伏》",
+   "venue": "北外滩友邦大剧院-大剧场(东大名路889号(提篮桥地铁站3号口步行120米))",
+   "shop": "北外滩友邦大剧院-大剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2027.01.14 - 01.17",
+   "date": "2027-01-14",
+   "date_end": "2027-01-17",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01OxPXcFjGBOD24P4m_!!2251059038.jpg",
+   "price": "180-880",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/516190",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/516190"
+    }
+   ],
+   "first_seen": "2026-10-30",
+   "is_new": false
+  },
+  {
    "id": "510697",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -2182,32 +2208,6 @@
     }
    ],
    "first_seen": "2026-10-05",
-   "is_new": false
-  },
-  {
-   "id": "502071",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "环境式驻演音乐剧《阿波罗尼亚》",
-   "venue": "阿波罗尼亚-一台好戏小剧场(汉口路650号亚洲大厦4楼星空间1号)",
-   "shop": "阿波罗尼亚-一台好戏小剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.16 - 2027.01.31",
-   "date": "2026-12-16",
-   "date_end": "2027-01-31",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01uDHblRvs0LC24P50_!!2251059038.jpg",
-   "price": "200-380",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/502071",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/502071"
-    }
-   ],
-   "first_seen": "2026-09-29",
    "is_new": false
   },
   {
@@ -2267,15 +2267,15 @@
    "source": "格瓦拉",
    "kind": "话剧",
    "title": "《怪谈 2.0》惊悚悬疑沉浸剧场｜灵异｜反转｜校园",
-   "venue": "佑林高中怪谈剧场(西藏南路1号上海大世界3楼·B2厅)",
+   "venue": "佑林高中怪谈剧场(西藏南路1号大世界3楼·B2厅)",
    "shop": "佑林高中怪谈剧场",
    "city": "上海",
    "city_id": 1,
-   "date_text": "2026.12.24 / 12.25",
+   "date_text": "2026.12.24 19:30 周四",
    "date": "2026-12-24",
-   "date_end": "2026-12-25",
+   "date_end": "2026-12-24",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01niJBzP2GdSktGSlyC_!!2251059038.jpg",
+   "poster": "https://p0.meituan.net/moviesh/c6e37d64fa352c6cad4a76a6a59d9bd647068.jpg",
    "price": "188-328",
    "tags": [],
    "url": "https://show.maoyan.com/detail/454869",
@@ -2286,6 +2286,32 @@
     }
    ],
    "first_seen": "2026-12-07",
+   "is_new": false
+  },
+  {
+   "id": "525427",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "[跨年约会必看·首演早鸟特惠]行进式悬疑沉浸式话剧《宋美龄耳环丢了》",
+   "venue": "爪马空间1号剧场(上海市虹口区公平路209号L4层L401号单元)",
+   "shop": "爪马空间1号剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.31 - 2027.01.03",
+   "date": "2026-12-31",
+   "date_end": "2027-01-03",
+   "status": "在售中",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958145c2f876b1b15d5345ec8611bfcc4f.jpg?imageMogr2/thumbnail/1104x1472%3E",
+   "price": "380-1140",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525427",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525427"
+    }
+   ],
+   "first_seen": "2026-12-12",
    "is_new": false
   },
   {
@@ -2419,29 +2445,29 @@
    "is_new": false
   },
   {
-   "id": "516190",
+   "id": "516375",
    "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "音乐剧《潜伏》",
-   "venue": "北外滩友邦大剧院-大剧场(东大名路889号(提篮桥地铁站3号口步行120米))",
-   "shop": "北外滩友邦大剧院-大剧场",
+   "kind": "话剧",
+   "title": "话剧《莎士比亚的罗朱》",
+   "venue": "茉莉花剧场(黄浦区北海路247号)",
+   "shop": "茉莉花剧场",
    "city": "上海",
    "city_id": 1,
-   "date_text": "2027.01.14 - 01.17",
-   "date": "2027-01-14",
-   "date_end": "2027-01-17",
+   "date_text": "2027.01.08 - 01.31",
+   "date": "2027-01-08",
+   "date_end": "2027-01-31",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01OxPXcFjGBOD24P4m_!!2251059038.jpg",
-   "price": "180-880",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01KmFTIhicACL24P4m_!!2251059038.jpg",
+   "price": "280-580",
    "tags": [],
-   "url": "https://show.maoyan.com/detail/516190",
+   "url": "https://show.maoyan.com/detail/516375",
    "links": [
     {
      "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/516190"
+     "url": "https://show.maoyan.com/detail/516375"
     }
    ],
-   "first_seen": "2026-10-30",
+   "first_seen": "2026-11-03",
    "is_new": false
   },
   {
@@ -2517,6 +2543,32 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/507689"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
+   "id": "502071",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "环境式驻演音乐剧《阿波罗尼亚》",
+   "venue": "阿波罗尼亚-一台好戏小剧场(汉口路650号亚洲大厦4楼星空间1号)",
+   "shop": "阿波罗尼亚-一台好戏小剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.16 - 2027.01.31",
+   "date": "2026-12-16",
+   "date_end": "2027-01-31",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01uDHblRvs0LC24P50_!!2251059038.jpg",
+   "price": "200-380",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/502071",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/502071"
     }
    ],
    "first_seen": "2026-09-29",
@@ -2601,32 +2653,6 @@
    "is_new": false
   },
   {
-   "id": "525427",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "[跨年约会必看·首演早鸟特惠]行进式悬疑沉浸式话剧《宋美龄耳环丢了》",
-   "venue": "爪马空间1号剧场(上海市虹口区公平路209号L4层L401号单元)",
-   "shop": "爪马空间1号剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.31 - 2027.01.03",
-   "date": "2026-12-31",
-   "date_end": "2027-01-03",
-   "status": "在售中",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958145c2f876b1b15d5345ec8611bfcc4f.jpg?imageMogr2/thumbnail/1104x1472%3E",
-   "price": "380-1140",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/525427",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/525427"
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "id": "522806",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -2676,6 +2702,32 @@
     }
    ],
    "first_seen": "2026-11-24",
+   "is_new": false
+  },
+  {
+   "id": "520440",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "音乐剧《GRAY HOUSE》",
+   "venue": "星空间·星空穹顶剧场(上海市黄浦区南京东路800号第一百货C馆11楼)",
+   "shop": "星空间·星空穹顶剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2027.01.21 - 01.30",
+   "date": "2027-01-21",
+   "date_end": "2027-01-30",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01NyXyaEglT2L24P50_!!2251059038.jpg",
+   "price": "199-499",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/520440",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/520440"
+    }
+   ],
+   "first_seen": "2026-11-19",
    "is_new": false
   },
   {
@@ -2757,32 +2809,6 @@
    "is_new": false
   },
   {
-   "id": "516375",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "话剧《莎士比亚的罗朱》",
-   "venue": "茉莉花剧场(黄浦区北海路247号)",
-   "shop": "茉莉花剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2027.01.08 - 01.31",
-   "date": "2027-01-08",
-   "date_end": "2027-01-31",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01KmFTIhicACL24P4m_!!2251059038.jpg",
-   "price": "280-580",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/516375",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/516375"
-    }
-   ],
-   "first_seen": "2026-11-03",
-   "is_new": false
-  },
-  {
    "id": "515112",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -2832,6 +2858,32 @@
     }
    ],
    "first_seen": "2026-10-25",
+   "is_new": false
+  },
+  {
+   "id": "513409",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "英国经典闹剧《演砸了》十周年纪念",
+   "venue": "茉莉花剧场(黄浦区北海路247号)",
+   "shop": "茉莉花剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.24 - 2027.01.03",
+   "date": "2026-12-24",
+   "date_end": "2027-01-03",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN019naFg7VPu7B1rgoB_!!2251059038.jpg",
+   "price": "80-580",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/513409",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/513409"
+    }
+   ],
+   "first_seen": "2026-10-22",
    "is_new": false
   },
   {
@@ -2991,6 +3043,32 @@
    "is_new": false
   },
   {
+   "id": "523379",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "开心麻花精分爆笑喜剧《一墙之隔》",
+   "venue": "上海艺海剧院(江宁路街道江宁路466号(近武定路))",
+   "shop": "艺海剧院--小剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.30 - 2027.01.10",
+   "date": "2026-12-30",
+   "date_end": "2027-01-10",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN015Rv547bJQPH24P50_!!2251059038.jpg",
+   "price": "199-599",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/523379",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/523379"
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
    "id": "522682",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -3092,32 +3170,6 @@
     }
    ],
    "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
-   "id": "520440",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "音乐剧《GRAY HOUSE》",
-   "venue": "星空间·星空穹顶剧场(上海市黄浦区南京东路800号第一百货C馆11楼)",
-   "shop": "星空间·星空穹顶剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2027.01.21 - 01.30",
-   "date": "2027-01-21",
-   "date_end": "2027-01-30",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01NyXyaEglT2L24P50_!!2251059038.jpg",
-   "price": "199-499",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/520440",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/520440"
-    }
-   ],
-   "first_seen": "2026-11-19",
    "is_new": false
   },
   {
@@ -3277,6 +3329,32 @@
    "is_new": false
   },
   {
+   "id": "381083",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "沉浸式治愈话剧《谨遵医嘱》",
+   "venue": "独角戏《谨遵医嘱》• 十一楼哪个剧场(汉口路650号亚洲大厦11楼•星空间605号•十一楼哪个剧场?)",
+   "shop": "独角戏《谨遵医嘱》• 十一楼哪个剧场",
+   "city": "上海",
+   "city_id": 1,
+   "date_text": "2026.12.16 19:30 周三",
+   "date": "2026-12-16",
+   "date_end": "2026-12-16",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01kJATDJx04oE24P50_!!2251059038.jpg",
+   "price": "180-380",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/381083",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/381083"
+    }
+   ],
+   "first_seen": "2026-10-09",
+   "is_new": false
+  },
+  {
    "id": "525717",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -3314,7 +3392,7 @@
    "date_text": "2027.01.29 / 01.30",
    "date": "2027-01-29",
    "date_end": "2027-01-30",
-   "status": "即将开售",
+   "status": "在售中",
    "poster": "https://p0.pipi.cn/mediaplus/fantasy_perform_fe/e42958148d3051f87b25cef5041d92dd37364.jpg?imageMogr2/quality/80",
    "price": "80-280",
    "tags": [],
@@ -3352,58 +3430,6 @@
     }
    ],
    "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
-   "id": "525600",
-   "source": "格瓦拉",
-   "kind": "音乐剧",
-   "title": "中文原创音乐剧《灵魂摆渡之永生》",
-   "venue": "上海大剧院(南京东路街道人民大道300号(近人民广场))",
-   "shop": "上海大剧院-大剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2027.03.05 - 03.07",
-   "date": "2027-03-05",
-   "date_end": "2027-03-07",
-   "status": "即将开售",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01b6bzFbQzDxH0gnh0_!!2251059038.jpg",
-   "price": "180-880",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/525600",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/525600"
-    }
-   ],
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
-   "id": "525536",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "上海外滩爆笑气味戏剧《天降财神》沉浸式演出 | 原创经典ip版权",
-   "venue": "次乐元空间(小东门街道中华路528号3层9309室(黄浦区融创外滩1号汇三楼次乐元空间))",
-   "shop": "次乐元空间",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.18 - 12.31",
-   "date": "2026-12-18",
-   "date_end": "2026-12-31",
-   "status": "在售中",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429581414dea46cb4d8a15f05a0222d257f0.png?imageMogr2/thumbnail/635x851%3E",
-   "price": "198-980",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/525536",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/525536"
-    }
-   ],
-   "first_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -3537,36 +3563,10 @@
    "is_new": false
   },
   {
-   "id": "523379",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "开心麻花精分爆笑喜剧《一墙之隔》",
-   "venue": "上海艺海剧院(江宁路街道江宁路466号(近武定路))",
-   "shop": "艺海剧院--小剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.30 - 2027.01.10",
-   "date": "2026-12-30",
-   "date_end": "2027-01-10",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN015Rv547bJQPH24P50_!!2251059038.jpg",
-   "price": "199-599",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/523379",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/523379"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
    "id": "523312",
    "source": "格瓦拉",
    "kind": "音乐剧",
-   "title": "中国首部禁毒题材音乐剧《重生》",
+   "title": "音乐剧《重生》",
    "venue": "海心剧院(上海市普陀区真华南路388号)",
    "shop": "海心剧院",
    "city": "上海",
@@ -3991,7 +3991,7 @@
    "date": "2026-12-24",
    "date_end": "2027-01-03",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01Nn0XL93iYtI0gnh0_!!2251059038.png",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01qLl4f1JHuqF0gnh0_!!2251059038.png",
    "price": "199-702.24",
    "tags": [],
    "url": "https://show.maoyan.com/detail/509350",
@@ -4210,32 +4210,6 @@
     }
    ],
    "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
-   "id": "381083",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "沉浸式治愈话剧《谨遵医嘱》",
-   "venue": "独角戏《谨遵医嘱》• 十一楼哪个剧场(汉口路650号亚洲大厦11楼•星空间605号•十一楼哪个剧场?)",
-   "shop": "独角戏《谨遵医嘱》• 十一楼哪个剧场",
-   "city": "上海",
-   "city_id": 1,
-   "date_text": "2026.12.16 19:30 周三",
-   "date": "2026-12-16",
-   "date_end": "2026-12-16",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01kJATDJx04oE24P50_!!2251059038.jpg",
-   "price": "180-380",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/381083",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/381083"
-    }
-   ],
-   "first_seen": "2026-10-09",
    "is_new": false
   },
   {
@@ -4939,6 +4913,32 @@
    ],
    "first_seen": "2026-09-29",
    "is_new": false
+  },
+  {
+   "id": "525817",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "圣诞·跨年买一赠一｜沉浸式互动戏剧《玩家The Life》｜全国小剧场金榜作品｜赛博全沉浸剧场",
+   "venue": "M511光影汇·5号演艺厅(西溪路511号M511光影汇2号楼1楼)",
+   "shop": "M511光影汇·5号演艺厅",
+   "city": "杭州",
+   "city_id": 3,
+   "date_text": "2026.12.24 - 2027.01.24",
+   "date": "2026-12-24",
+   "date_end": "2027-01-24",
+   "status": "在售中",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958148d377e9fd15b28daaceb9a87a6dec.png?imageMogr2/thumbnail/1020x1360%3E",
+   "price": "149-448",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525817",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525817"
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "is_new": true
   },
   {
    "id": "525016",
@@ -5836,7 +5836,7 @@
    "date_text": "2027.03.28 19:30 周日",
    "date": "2027-03-28",
    "date_end": "2027-03-28",
-   "status": "即将开售",
+   "status": "在售中",
    "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01Q8Y2AeZlCkC2XMAO_!!4611686018427383646-0-item_pic.jpg",
    "price": "80-580",
    "tags": [],
@@ -6007,58 +6007,6 @@
    "is_new": false
   },
   {
-   "id": "498461",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "玄武湖精品互动戏剧《无人生还》｜悬疑惊悚｜百老汇经典戏剧",
-   "venue": "沉浸式金牌剧场(旗舰总店)(南京市鼓楼区中央路201号金茂览秀城四层L412铺)",
-   "shop": "沉浸式金牌剧场(旗舰总店)",
-   "city": "南京",
-   "city_id": 5,
-   "date_text": "2026.12.15 - 2026.12.31",
-   "date": "2026-12-15",
-   "date_end": "2026-12-31",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01X9BnIZtKVoK24P50_!!2251059038.jpg",
-   "price": "188-956",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/498461",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/498461"
-    }
-   ],
-   "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
-   "id": "508291",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "南京市文旅消费政府补贴剧目·2026·南京戏剧节·大道文化出品 陈佩斯主演话剧《惊梦》",
-   "venue": "南京保利大剧院大剧场(南京市建邺区邺城路6号（南京国际青年文化中心）)",
-   "shop": "南京保利大剧院大剧场",
-   "city": "南京",
-   "city_id": 5,
-   "date_text": "2026.12.25 - 12.27",
-   "date": "2026-12-25",
-   "date_end": "2026-12-27",
-   "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01l4YoJnRWd2K1pITj_!!2251059038.png",
-   "price": "180-1080",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/508291",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/508291"
-    }
-   ],
-   "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
    "id": "503666",
    "source": "格瓦拉",
    "kind": "音乐剧",
@@ -6079,6 +6027,32 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/503666"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
+   "id": "498461",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "玄武湖精品互动戏剧《无人生还》｜悬疑惊悚｜百老汇经典戏剧",
+   "venue": "沉浸式金牌剧场(旗舰总店)(南京市鼓楼区中央路201号金茂览秀城四层L412铺)",
+   "shop": "沉浸式金牌剧场(旗舰总店)",
+   "city": "南京",
+   "city_id": 5,
+   "date_text": "2026.12.15 - 2026.12.31",
+   "date": "2026-12-15",
+   "date_end": "2026-12-31",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01X9BnIZtKVoK24P50_!!2251059038.jpg",
+   "price": "188-956",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/498461",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/498461"
     }
    ],
    "first_seen": "2026-09-29",
@@ -6134,6 +6108,32 @@
     }
    ],
    "first_seen": "2026-10-27",
+   "is_new": false
+  },
+  {
+   "id": "508291",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "南京市文旅消费政府补贴剧目·2026·南京戏剧节·大道文化出品 陈佩斯主演话剧《惊梦》",
+   "venue": "南京保利大剧院大剧场(南京市建邺区邺城路6号（南京国际青年文化中心）)",
+   "shop": "南京保利大剧院大剧场",
+   "city": "南京",
+   "city_id": 5,
+   "date_text": "2026.12.25 - 12.27",
+   "date": "2026-12-25",
+   "date_end": "2026-12-27",
+   "status": "在售中",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01l4YoJnRWd2K1pITj_!!2251059038.png",
+   "price": "180-1080",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/508291",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/508291"
+    }
+   ],
+   "first_seen": "2026-09-29",
    "is_new": false
   },
   {
@@ -6873,10 +6873,10 @@
    "shop": "南京雨花剧院",
    "city": "南京",
    "city_id": 5,
-   "date_text": "2026.12.19 19:30 周六",
-   "date": "2026-12-19",
-   "date_end": "2026-12-19",
-   "status": "在售中",
+   "date_text": "2027.04.17 19:30 周六",
+   "date": "2027-04-17",
+   "date_end": "2027-04-17",
+   "status": "演出延期",
    "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN01NZOV8LIw0qD24P50_!!2251059038.jpg",
    "price": "100-380",
    "tags": [],
@@ -7215,7 +7215,7 @@
    "date": "2026-12-20",
    "date_end": "2027-01-24",
    "status": "在售中",
-   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01PughTPFfouC24P4m_!!4611686018427383646-2-item_pic.png",
+   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01LqnOqffqfwE24P4m_!!4611686018427383646-2-item_pic.png",
    "price": "99-398",
    "tags": [],
    "url": "https://show.maoyan.com/detail/491631",
@@ -7671,32 +7671,6 @@
    "is_new": false
   },
   {
-   "id": "418764",
-   "source": "格瓦拉",
-   "kind": "话剧",
-   "title": "大型原创沉浸式舞台剧《梦寻西施》",
-   "venue": "梦寻西施(苎罗东路2号西施故里郑氏宗祠内)",
-   "shop": "梦寻西施",
-   "city": "绍兴",
-   "city_id": 104,
-   "date_text": "2026.12.15 - 12.31",
-   "date": "2026-12-15",
-   "date_end": "2026-12-31",
-   "status": "在售中",
-   "poster": "https://p0.pipi.cn/mediaplus/fantasy_perform_fe/0fa334b7bf88d3fa463f67a42b3a8a51ad978.png?imageMogr2/quality/80",
-   "price": "68-298",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/418764",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/418764"
-    }
-   ],
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
    "id": "517925",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -7720,6 +7694,32 @@
     }
    ],
    "first_seen": "2026-11-11",
+   "is_new": false
+  },
+  {
+   "id": "418764",
+   "source": "格瓦拉",
+   "kind": "话剧",
+   "title": "大型原创沉浸式舞台剧《梦寻西施》",
+   "venue": "梦寻西施(苎罗东路2号西施故里郑氏宗祠内)",
+   "shop": "梦寻西施",
+   "city": "绍兴",
+   "city_id": 104,
+   "date_text": "2026.12.15 - 12.31",
+   "date": "2026-12-15",
+   "date_end": "2026-12-31",
+   "status": "在售中",
+   "poster": "https://p0.pipi.cn/mediaplus/fantasy_perform_fe/0fa334b7bf88d3fa463f67a42b3a8a51ad978.png?imageMogr2/quality/80",
+   "price": "68-298",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/418764",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/418764"
+    }
+   ],
+   "first_seen": "2026-11-30",
    "is_new": false
   },
   {
@@ -7892,7 +7892,7 @@
    "date_end": "2026-12-19",
    "status": "在售中",
    "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01b6uJVfCEdHE0gnh0_!!2251059038.png",
-   "price": "33-380",
+   "price": "80-380",
    "tags": [],
    "url": "https://show.maoyan.com/detail/511399",
    "links": [
@@ -7939,8 +7939,8 @@
    "shop": "辣壳恣剧场",
    "city": "徐州",
    "city_id": 92,
-   "date_text": "2026.12.15 - 2027.01.31",
-   "date": "2026-12-15",
+   "date_text": "2026.12.16 - 2027.01.31",
+   "date": "2026-12-16",
    "date_end": "2027-01-31",
    "status": "在售中",
    "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429589a7f0b8184574ea9a7cd08102909a6d.png?imageMogr2/thumbnail/672x896%3E",
@@ -8217,6 +8217,32 @@
    "is_new": false
   },
   {
+   "id": "525867",
+   "source": "格瓦拉",
+   "kind": "音乐剧",
+   "title": "音乐剧\"元\"年·《坏家伙》MusicalShow",
+   "venue": "衢州保利大剧院(白云街道三江东路26号C座衢州保利大剧院)",
+   "shop": "衢州保利大剧院",
+   "city": "衢州",
+   "city_id": 106,
+   "date_text": "2027.03.20 / 03.21",
+   "date": "2027-03-20",
+   "date_end": "2027-03-21",
+   "status": "即将开售",
+   "poster": "https://p0.meituan.net/moviesh/38939e8f5457e74f08ea5a574476f5f6228404.png",
+   "price": "50-588",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525867",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525867"
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "is_new": true
+  },
+  {
    "id": "513938",
    "source": "格瓦拉",
    "kind": "话剧",
@@ -8369,6 +8395,31 @@
    "is_new": false
   },
   {
+   "id": "dm1107058477888",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "【早鸟折扣】【Sketch+即兴喜剧】【爆笑现场】《惊奇喜剧夜》—今晚，快乐是唯一的正事！",
+   "venue": "HAVEASEAT来座剧场(上海市长宁区来福士广场东区02-50A)",
+   "shop": "HAVEASEAT来座剧场",
+   "city": "上海",
+   "date_text": "2026.12.18-2027.01.16",
+   "date": "2026-12-18",
+   "date_end": "2027-01-16",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01vnm6HPjgyWI24P4m_!!4611686018427383646-0-item_pic.jpg",
+   "price": "118-338",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=1107058477888",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1107058477888"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
    "id": "dm1068815229872",
    "source": "大麦",
    "kind": "音乐剧",
@@ -8444,31 +8495,6 @@
    "is_new": false
   },
   {
-   "id": "dm1107058477888",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "【早鸟折扣】【Sketch+即兴喜剧】【爆笑现场】《惊奇喜剧夜》—今晚，快乐是唯一的正事！",
-   "venue": "HAVEASEAT来座剧场(上海市长宁区来福士广场东区02-50A)",
-   "shop": "HAVEASEAT来座剧场",
-   "city": "上海",
-   "date_text": "2026.12.18-2027.01.16",
-   "date": "2026-12-18",
-   "date_end": "2027-01-16",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01vnm6HPjgyWI24P4m_!!4611686018427383646-0-item_pic.jpg",
-   "price": "118-338",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=1107058477888",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1107058477888"
-    }
-   ],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "id": "dm1051256420695",
    "source": "大麦",
    "kind": "音乐剧",
@@ -8491,35 +8517,6 @@
     }
    ],
    "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
-   "id": "395150",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "惊悚鬼混沉浸式《开关SWITCH》",
-   "venue": "惊悚鬼混沉浸式笑场《开关SWITCH》(西藏南路1号上海大世界2楼·B厅)",
-   "shop": "惊悚鬼混沉浸式笑场《开关SWITCH》",
-   "city": "上海",
-   "date_text": "2026.12.16 - 12.20",
-   "date": "2026-12-16",
-   "date_end": "2026-12-16",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01T74IqXDXd4H24P50_!!2251059038.jpg",
-   "price": "98-349",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/395150",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=861997457644"
-    },
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/395150"
-    }
-   ],
-   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -8648,28 +8645,53 @@
    "is_new": false
   },
   {
-   "id": "dm777831563570",
+   "id": "dm961157087108",
    "source": "大麦",
    "kind": "话剧",
-   "title": "破笼之宴——大型沉浸式戏剧《新世界庄园》全新晚宴版",
-   "venue": "上海影视乐园(车亭公路211号)",
-   "shop": "上海影视乐园",
+   "title": "【 魔都必打卡！】玫瑰奇迹｜近景吧台魔术秀｜ Jason·林冠廷·饼饼｜个人专场！",
+   "venue": "玫瑰奇迹魔术剧场(上海市黄浦区打浦桥街道徐家汇路69号LuOne凯德晶萃广场L5-13玫瑰奇迹魔术剧场)",
+   "shop": "玫瑰奇迹魔术剧场",
    "city": "上海",
-   "date_text": "2026.12.19-2028.05.20",
-   "date": "2026-12-19",
-   "date_end": "2028-05-20",
+   "date_text": "2026.12.17-2027.01.03",
+   "date": "2026-12-17",
+   "date_end": "2027-01-03",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01BplKh5WDaLC24P4m_!!4611686018427383646-2-item_pic.png",
-   "price": "888",
+   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01SkD9GAbbSME1pITk_!!4611686018427383646-0-item_pic.jpg",
+   "price": "150-480",
    "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=777831563570",
+   "url": "https://m.damai.cn/shows/item.html?id=961157087108",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=777831563570"
+     "url": "https://m.damai.cn/shows/item.html?id=961157087108"
     }
    ],
-   "first_seen": "2026-09-29",
+   "first_seen": "2026-11-30",
+   "is_new": false
+  },
+  {
+   "id": "dm1109155524708",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "爆笑魔都相亲话剧｜《天降财神》｜爆款热销｜超智商犯罪｜绝佳体验",
+   "venue": "次乐元空间(上海外滩店)(融创外滩壹号汇3层(小南门地铁站1号口步行90米))",
+   "shop": "次乐元空间(上海外滩店)",
+   "city": "上海",
+   "date_text": "2026.12.15-2027.01.06",
+   "date": "2026-12-15",
+   "date_end": "2027-01-06",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01UXhJu8NbS9G24P50_!!2251059038.jpg",
+   "price": "35-666",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=1109155524708",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1109155524708"
+    }
+   ],
+   "first_seen": "2026-12-14",
    "is_new": false
   },
   {
@@ -8698,6 +8720,35 @@
    "is_new": false
   },
   {
+   "id": "395150",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "惊悚鬼混沉浸式《开关SWITCH》",
+   "venue": "惊悚鬼混沉浸式笑场《开关SWITCH》(西藏南路1号上海大世界2楼·B厅)",
+   "shop": "惊悚鬼混沉浸式笑场《开关SWITCH》",
+   "city": "上海",
+   "date_text": "2026.12.16 - 12.20",
+   "date": "2026-12-16",
+   "date_end": "2026-12-16",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01T74IqXDXd4H24P50_!!2251059038.jpg",
+   "price": "98-349",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/395150",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=861997457644"
+    },
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/395150"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
    "id": "dm1104940115967",
    "source": "大麦",
    "kind": "话剧",
@@ -8705,11 +8756,11 @@
    "venue": "咯吱沉浸剧场(上海市黄浦区南京东路635号永安百货3层B15-01F03-01-0021室)",
    "shop": "咯吱沉浸剧场",
    "city": "上海",
-   "date_text": "2026.12.15-12.25",
+   "date_text": "2026.12.15-2027.01.10",
    "date": "2026-12-15",
-   "date_end": "2026-12-15",
+   "date_end": "2027-01-10",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01xwuzViHXgkD24P4m_!!4611686018427383646-2-item_pic.png",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN011JXzcxMsDsE24P4m_!!2251059038.png",
    "price": "29.9-768",
    "tags": [],
    "url": "https://m.damai.cn/shows/item.html?id=1104940115967",
@@ -8759,7 +8810,7 @@
    "date": "2026-12-18",
    "date_end": "2026-12-18",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01ix5GmeP9saD1YgDo_!!4611686018427383646-0-item_pic.jpg",
+   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01oS7HpqSHwpI1YgDo_!!4611686018427383646-0-item_pic.jpg",
    "price": "19.9-539",
    "tags": [],
    "url": "https://m.damai.cn/shows/item.html?id=1027189650001",
@@ -8973,6 +9024,31 @@
    "is_new": false
   },
   {
+   "id": "dm777831563570",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "破笼之宴——大型沉浸式戏剧《新世界庄园》全新晚宴版",
+   "venue": "上海影视乐园(车亭公路211号)",
+   "shop": "上海影视乐园",
+   "city": "上海",
+   "date_text": "2026.12.19-2028.05.20",
+   "date": "2026-12-19",
+   "date_end": "2028-05-20",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01BplKh5WDaLC24P4m_!!4611686018427383646-2-item_pic.png",
+   "price": "888",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=777831563570",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=777831563570"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
    "id": "dm908792616168",
    "source": "大麦",
    "kind": "话剧",
@@ -9073,56 +9149,6 @@
    "is_new": false
   },
   {
-   "id": "dm961157087108",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "【 魔都必打卡！】玫瑰奇迹｜近景吧台魔术秀｜ Jason·林冠廷·饼饼｜个人专场！",
-   "venue": "玫瑰奇迹魔术剧场(上海市黄浦区打浦桥街道徐家汇路69号LuOne凯德晶萃广场L5-13玫瑰奇迹魔术剧场)",
-   "shop": "玫瑰奇迹魔术剧场",
-   "city": "上海",
-   "date_text": "2026.12.17-2027.01.03",
-   "date": "2026-12-17",
-   "date_end": "2027-01-03",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01SkD9GAbbSME1pITk_!!4611686018427383646-0-item_pic.jpg",
-   "price": "150-480",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=961157087108",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=961157087108"
-    }
-   ],
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "dm1109155524708",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "爆笑魔都相亲戏剧｜《天降财神》｜爆款热销｜超智商犯罪｜绝佳体验",
-   "venue": "次乐元空间(上海外滩店)(融创外滩壹号汇3层(小南门地铁站1号口步行90米))",
-   "shop": "次乐元空间(上海外滩店)",
-   "city": "上海",
-   "date_text": "2026.12.15-2027.01.06",
-   "date": "2026-12-15",
-   "date_end": "2027-01-06",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01UXhJu8NbS9G24P50_!!2251059038.jpg",
-   "price": "35-666",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=1109155524708",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1109155524708"
-    }
-   ],
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
    "id": "dm1082021450852",
    "source": "大麦",
    "kind": "话剧",
@@ -9173,31 +9199,6 @@
    "is_new": false
   },
   {
-   "id": "dm757467776029",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "邓咘利哆魔术馆《魔术三重奏》近景魔术—魔术师小k",
-   "venue": "CGV邓咘利哆魔术馆(丽水路58号乐堤港A区5F)",
-   "shop": "CGV邓咘利哆魔术馆",
-   "city": "杭州",
-   "date_text": "2026.12.20-2027.01.31",
-   "date": "2026-12-20",
-   "date_end": "2027-01-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01BR5DlE2GdSYGdE8Ak_!!2251059038.png",
-   "price": "150-420",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=757467776029",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=757467776029"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
    "id": "dm1099695539752",
    "source": "大麦",
    "kind": "话剧",
@@ -9210,7 +9211,7 @@
    "date_end": "2026-12-26",
    "status": "去购票",
    "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01OlyDki1pqrB24P50_!!2251059038.jpg",
-   "price": "49.9",
+   "price": "49.9-169.9",
    "tags": [],
    "url": "https://m.damai.cn/shows/item.html?id=1099695539752",
    "links": [
@@ -9273,6 +9274,31 @@
    "is_new": false
   },
   {
+   "id": "dm944139339003",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "欢乐相遇《上位游戏》凶手再现｜沉浸式互动·悬疑推理·爆笑解压·约会打卡必看",
+   "venue": "斗萌喜剧·沉浸式演出剧场B厅(西湖银泰店)(杭州市延安路98号西湖银泰负一楼)",
+   "shop": "斗萌喜剧·沉浸式演出剧场B厅(西湖银泰店)",
+   "city": "杭州",
+   "date_text": "2026.12.17-2027.02.28",
+   "date": "2026-12-17",
+   "date_end": "2027-02-28",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01je6GBm2GdSmLK2pba_!!2251059038.jpg",
+   "price": "29-698",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=944139339003",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=944139339003"
+    }
+   ],
+   "first_seen": "2026-11-05",
+   "is_new": false
+  },
+  {
    "id": "dm1005155654982",
    "source": "大麦",
    "kind": "话剧",
@@ -9323,6 +9349,31 @@
    "is_new": false
   },
   {
+   "id": "dm757467776029",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "邓咘利哆魔术馆《魔术三重奏》近景魔术—魔术师小k",
+   "venue": "CGV邓咘利哆魔术馆(丽水路58号乐堤港A区5F)",
+   "shop": "CGV邓咘利哆魔术馆",
+   "city": "杭州",
+   "date_text": "2026.12.20-2027.01.31",
+   "date": "2026-12-20",
+   "date_end": "2027-01-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01BR5DlE2GdSYGdE8Ak_!!2251059038.png",
+   "price": "150-420",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=757467776029",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=757467776029"
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
    "id": "dm1088264261504",
    "source": "大麦",
    "kind": "话剧",
@@ -9348,31 +9399,6 @@
    "is_new": false
   },
   {
-   "id": "dm944139339003",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "欢乐相遇《上位游戏》凶手再现｜沉浸式互动·悬疑推理·爆笑解压·约会打卡必看",
-   "venue": "斗萌喜剧·沉浸式演出剧场B厅(西湖银泰店)(杭州市延安路98号西湖银泰负一楼)",
-   "shop": "斗萌喜剧·沉浸式演出剧场B厅(西湖银泰店)",
-   "city": "杭州",
-   "date_text": "2026.12.16-2027.02.28",
-   "date": "2026-12-16",
-   "date_end": "2027-02-28",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01je6GBm2GdSmLK2pba_!!2251059038.jpg",
-   "price": "29-698",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=944139339003",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=944139339003"
-    }
-   ],
-   "first_seen": "2026-11-05",
-   "is_new": false
-  },
-  {
    "id": "dm735584619067",
    "source": "大麦",
    "kind": "话剧",
@@ -9395,31 +9421,6 @@
     }
    ],
    "first_seen": "2026-09-29",
-   "is_new": false
-  },
-  {
-   "id": "dm811618179679",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "《只此周庄》行浸式多维空间剧",
-   "venue": "只此周庄行浸式多维空间剧(江苏省苏州市昆山市周庄镇全福路66号周庄古镇)",
-   "shop": "只此周庄行浸式多维空间剧",
-   "city": "苏州",
-   "date_text": "2026.12.15-12.16",
-   "date": "2026-12-15",
-   "date_end": "2026-12-15",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01wIvDbo47PtG1chys_!!4611686018427383646-2-item_pic.png",
-   "price": "218-220",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=811618179679",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=811618179679"
-    }
-   ],
-   "first_seen": "2026-11-26",
    "is_new": false
   },
   {
@@ -9498,6 +9499,31 @@
    "is_new": false
   },
   {
+   "id": "dm912346659298",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "滑稽戏导赏与沉浸式体验——《姑苏笑林苑》第二季",
+   "venue": "苏州文化艺术中心- 1# 国风剧场(观枫街1号苏州文化艺术中心-苏艺演艺文化集聚区)",
+   "shop": "苏州文化艺术中心- 1# 国风剧场",
+   "city": "苏州",
+   "date_text": "2026.12.20-12.27",
+   "date": "2026-12-20",
+   "date_end": "2026-12-20",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01RLPzUB2GdSlbo3BxP_!!2251059038.jpg",
+   "price": "80-180",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=912346659298",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=912346659298"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
    "id": "dm1034667770439",
    "source": "大麦",
    "kind": "话剧",
@@ -9523,28 +9549,28 @@
    "is_new": false
   },
   {
-   "id": "dm912346659298",
+   "id": "dm811618179679",
    "source": "大麦",
    "kind": "话剧",
-   "title": "滑稽戏导赏与沉浸式体验——《姑苏笑林苑》第二季",
-   "venue": "苏州文化艺术中心- 1# 国风剧场(观枫街1号苏州文化艺术中心-苏艺演艺文化集聚区)",
-   "shop": "苏州文化艺术中心- 1# 国风剧场",
+   "title": "《只此周庄》行浸式多维空间剧",
+   "venue": "只此周庄行浸式多维空间剧(江苏省苏州市昆山市周庄镇全福路66号周庄古镇)",
+   "shop": "只此周庄行浸式多维空间剧",
    "city": "苏州",
-   "date_text": "2026.12.20-12.27",
-   "date": "2026-12-20",
-   "date_end": "2026-12-20",
+   "date_text": "2026.12.15-12.16",
+   "date": "2026-12-15",
+   "date_end": "2026-12-15",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01RLPzUB2GdSlbo3BxP_!!2251059038.jpg",
-   "price": "80-180",
+   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01wIvDbo47PtG1chys_!!4611686018427383646-2-item_pic.png",
+   "price": "218-220",
    "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=912346659298",
+   "url": "https://m.damai.cn/shows/item.html?id=811618179679",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=912346659298"
+     "url": "https://m.damai.cn/shows/item.html?id=811618179679"
     }
    ],
-   "first_seen": "2026-09-29",
+   "first_seen": "2026-11-26",
    "is_new": false
   },
   {
@@ -9667,6 +9693,31 @@
     {
      "source": "大麦",
      "url": "https://m.damai.cn/shows/item.html?id=1064439065353"
+    }
+   ],
+   "first_seen": "2026-09-29",
+   "is_new": false
+  },
+  {
+   "id": "dm961240065735",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "《清洗》海外爆款畅销｜心理悬疑｜反转反转再反转｜猫鼠游戏｜灵魂共振｜抽丝剥茧｜",
+   "venue": "清洗小剧场(新街口建华大厦3楼多园青年旅舍清洗小剧场)",
+   "shop": "清洗小剧场",
+   "city": "南京",
+   "date_text": "2026.12.19-12.27",
+   "date": "2026-12-19",
+   "date_end": "2026-12-19",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01RrcHitgaJSL24P4m_!!4611686018427383646-2-item_pic.png",
+   "price": "98-589",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=961240065735",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=961240065735"
     }
    ],
    "first_seen": "2026-09-29",
@@ -9848,31 +9899,6 @@
    "is_new": false
   },
   {
-   "id": "dm1069215546675",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "【南京独家】原创沉浸式互动戏剧《多见一面》爆笑x温情x反转 | 音乐x魔术跨界 | 王君睿王瑞岩高欣",
-   "venue": "凝固时间沉浸剧场(南京市玄武区长江路101号7层)",
-   "shop": "凝固时间沉浸剧场",
-   "city": "南京",
-   "date_text": "2026.12.26 周六 19:30",
-   "date": "2026-12-26",
-   "date_end": "2026-12-26",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01UvcpRuDGw5K24P4m_!!4611686018427383646-2-item_pic.png",
-   "price": "108-168",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=1069215546675",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1069215546675"
-    }
-   ],
-   "first_seen": "2026-10-19",
-   "is_new": false
-  },
-  {
    "id": "dm1101775533907",
    "source": "大麦",
    "kind": "话剧",
@@ -9898,29 +9924,79 @@
    "is_new": false
   },
   {
-   "id": "dm961240065735",
+   "id": "dm1069215546675",
    "source": "大麦",
    "kind": "话剧",
-   "title": "《清洗》海外爆款畅销｜心理悬疑｜反转反转再反转｜猫鼠游戏｜灵魂共振｜抽丝剥茧｜",
-   "venue": "清洗小剧场(新街口建华大厦3楼多园青年旅舍清洗小剧场)",
-   "shop": "清洗小剧场",
+   "title": "【南京独家】原创沉浸式互动戏剧《多见一面》爆笑x温情x反转 | 音乐x魔术跨界 | 王君睿王瑞岩高欣",
+   "venue": "凝固时间沉浸剧场(南京市玄武区长江路101号7层)",
+   "shop": "凝固时间沉浸剧场",
    "city": "南京",
-   "date_text": "2026.12.19-12.27",
-   "date": "2026-12-19",
-   "date_end": "2026-12-19",
+   "date_text": "2026.12.26 周六 19:30",
+   "date": "2026-12-26",
+   "date_end": "2026-12-26",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01RrcHitgaJSL24P4m_!!4611686018427383646-2-item_pic.png",
-   "price": "98-589",
+   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01UvcpRuDGw5K24P4m_!!4611686018427383646-2-item_pic.png",
+   "price": "108-168",
    "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=961240065735",
+   "url": "https://m.damai.cn/shows/item.html?id=1069215546675",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=961240065735"
+     "url": "https://m.damai.cn/shows/item.html?id=1069215546675"
     }
    ],
-   "first_seen": "2026-09-29",
+   "first_seen": "2026-10-19",
    "is_new": false
+  },
+  {
+   "id": "dm990612777798",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "沉浸式互动喜剧《海上大劫》|一场笑浪与命运交织的海上奇遇！",
+   "venue": "Action studio戏剧餐吧(锁金村街道龙蟠路108号金陵style浪漫中心B131-A)",
+   "shop": "Action studio戏剧餐吧",
+   "city": "南京",
+   "date_text": "2026.12.19-2027.01.09",
+   "date": "2026-12-19",
+   "date_end": "2027-01-09",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01uibL5ZeAcWI1jl3m_!!4611686018427383646-2-item_pic.png",
+   "price": "138-336",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=990612777798",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=990612777798"
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "is_new": true
+  },
+  {
+   "id": "dm955735306344",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "《零肆贰叁》沉浸式民国谍战互动剧丨推理搜证丨全员伪装",
+   "venue": "Action studio戏剧餐吧(锁金村街道龙蟠路108号金陵style浪漫中心B131-A)",
+   "shop": "Action studio戏剧餐吧",
+   "city": "南京",
+   "date_text": "2026.12.20-12.27",
+   "date": "2026-12-20",
+   "date_end": "2026-12-20",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01R5NmaA8JhIC2VLLD_!!4611686018427383646-0-item_pic.jpg",
+   "price": "138-300",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=955735306344",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=955735306344"
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "is_new": true
   },
   {
    "id": "dm1103465468114",
@@ -9998,31 +10074,6 @@
    "is_new": false
   },
   {
-   "id": "dm1094596252850",
-   "source": "大麦",
-   "kind": "话剧",
-   "title": "沉浸式喜剧魔术互动剧《万万没想到》| 爆笑现场+奇妙互动@开心喜聚精品剧",
-   "venue": "开心喜聚情绪剧场(常州吾悦广场店)(常州市钟楼区延陵西路123号吾悦广场三层)",
-   "shop": "开心喜聚情绪剧场(常州吾悦广场店)",
-   "city": "常州",
-   "date_text": "2026.12.15-12.27",
-   "date": "2026-12-15",
-   "date_end": "2026-12-15",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01e4KP3StLE2B24P4m_!!4611686018427383646-2-item_pic.png",
-   "price": "68-208",
-   "tags": [],
-   "url": "https://m.damai.cn/shows/item.html?id=1094596252850",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1094596252850"
-    }
-   ],
-   "first_seen": "2026-11-02",
-   "is_new": false
-  },
-  {
    "id": "dm1105960119189",
    "source": "大麦",
    "kind": "话剧",
@@ -10045,6 +10096,31 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "id": "dm1094596252850",
+   "source": "大麦",
+   "kind": "话剧",
+   "title": "沉浸式喜剧魔术互动剧《万万没想到》| 爆笑现场+奇妙互动@开心喜聚精品剧",
+   "venue": "开心喜聚情绪剧场(常州吾悦广场店)(常州市钟楼区延陵西路123号吾悦广场三层)",
+   "shop": "开心喜聚情绪剧场(常州吾悦广场店)",
+   "city": "常州",
+   "date_text": "2026.12.15-12.27",
+   "date": "2026-12-15",
+   "date_end": "2026-12-15",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01e4KP3StLE2B24P4m_!!4611686018427383646-2-item_pic.png",
+   "price": "68-208",
+   "tags": [],
+   "url": "https://m.damai.cn/shows/item.html?id=1094596252850",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1094596252850"
+    }
+   ],
+   "first_seen": "2026-11-02",
    "is_new": false
   },
   {
@@ -11228,32 +11304,6 @@
    "is_new": false
   },
   {
-   "id": "497705",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
-   "venue": "新世纪福音战士·30周年纪念活动-上海新世界E展空间(南京西路2-68号(上海新世界城11楼))",
-   "shop": "新世纪福音战士·30周年纪念活动-上海新世界E展空间",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.15 - 2027.01.03",
-   "date": "2026-12-15",
-   "date_end": "2027-01-03",
-   "status": "",
-   "poster": "https://p1.pipi.cn/mediaplus/fantasy_perform_fe/e42958bf7f05c2fa46b24eab349439751574c.png?imageMogr2/quality/80",
-   "price": "79-89",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/497705",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/497705"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
    "id": "515404",
    "source": "格瓦拉",
    "kind": "展览",
@@ -11277,6 +11327,32 @@
     }
    ],
    "first_seen": "2026-11-13",
+   "is_new": false
+  },
+  {
+   "id": "497705",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
+   "venue": "新世纪福音战士·30周年纪念活动-上海新世界E展空间(南京西路2-68号(上海新世界城11楼))",
+   "shop": "新世纪福音战士·30周年纪念活动-上海新世界E展空间",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.15 - 2027.01.03",
+   "date": "2026-12-15",
+   "date_end": "2027-01-03",
+   "status": "",
+   "poster": "https://p1.pipi.cn/mediaplus/fantasy_perform_fe/e42958bf7f05c2fa46b24eab349439751574c.png?imageMogr2/quality/80",
+   "price": "79-89",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/497705",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/497705"
+    }
+   ],
+   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -11462,32 +11538,6 @@
    "is_new": false
   },
   {
-   "id": "508724",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "上海《魔法少女小圆》15周年纪念特展",
-   "venue": "e展空间(南京西路2号-68号上海新世界城11楼)",
-   "shop": "e展空间",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.15 - 2027.01.03",
-   "date": "2026-12-15",
-   "date_end": "2027-01-03",
-   "status": "",
-   "poster": "https://p1.pipi.cn/mediaplus/fantasy_perform_fe/e4295814529e3278b18dd4b763d9a73edf920.png?imageMogr2/quality/80",
-   "price": "98-313.6",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/508724",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/508724"
-    }
-   ],
-   "first_seen": "2026-11-04",
-   "is_new": false
-  },
-  {
    "id": "517990",
    "source": "格瓦拉",
    "kind": "展览",
@@ -11577,7 +11627,7 @@
    "date_text": "2026.09.24 - 2027.01.24",
    "date": "2026-09-24",
    "date_end": "2027-01-24",
-   "status": "",
+   "status": "去购票",
    "poster": "https://p0.pipi.cn/mediaplus/fantasy_perform_fe/e429586ef876e39fd1f87b43944ff7f2c28a6.jpg?imageMogr2/quality/80",
    "price": "39-78",
    "tags": [],
@@ -11589,6 +11639,32 @@
     }
    ],
    "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "508724",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "上海《魔法少女小圆》15周年纪念特展",
+   "venue": "e展空间(南京西路2号-68号上海新世界城11楼)",
+   "shop": "e展空间",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.15 - 2027.01.03",
+   "date": "2026-12-15",
+   "date_end": "2027-01-03",
+   "status": "",
+   "poster": "https://p1.pipi.cn/mediaplus/fantasy_perform_fe/e4295814529e3278b18dd4b763d9a73edf920.png?imageMogr2/quality/80",
+   "price": "98-313.6",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/508724",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/508724"
+    }
+   ],
+   "first_seen": "2026-11-04",
    "is_new": false
   },
   {
@@ -11618,32 +11694,6 @@
    "is_new": false
   },
   {
-   "id": "521006",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "歌剧幻境——巴黎歌剧院沉浸式VR体验",
-   "venue": "上海大歌剧院4F展厅(上海市浦东新区咏展路1号)",
-   "shop": "上海大歌剧院4F展厅",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.15 - 12.31",
-   "date": "2026-12-15",
-   "date_end": "2026-12-31",
-   "status": "去购票",
-   "poster": "https://p0.meituan.net/moviesh/187b715fd09da5f3f90d53476869163f284192.jpg",
-   "price": "138-158",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/521006",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/521006"
-    }
-   ],
-   "first_seen": "2026-11-23",
-   "is_new": false
-  },
-  {
    "id": "453007",
    "source": "格瓦拉",
    "kind": "展览",
@@ -11667,6 +11717,32 @@
     }
    ],
    "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "id": "521006",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "歌剧幻境——巴黎歌剧院沉浸式VR体验",
+   "venue": "上海大歌剧院4F展厅(上海市浦东新区咏展路1号)",
+   "shop": "上海大歌剧院4F展厅",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.16 - 12.31",
+   "date": "2026-12-16",
+   "date_end": "2026-12-31",
+   "status": "去购票",
+   "poster": "https://p0.meituan.net/moviesh/187b715fd09da5f3f90d53476869163f284192.jpg",
+   "price": "138-158",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/521006",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/521006"
+    }
+   ],
+   "first_seen": "2026-11-23",
    "is_new": false
   },
   {
@@ -11696,32 +11772,6 @@
    "is_new": false
   },
   {
-   "id": "523898",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "行迹·《命运-冠位指定》终章特展贩售礼包",
-   "venue": "上海静安大悦城(西藏北路198号)",
-   "shop": "上海静安大悦城",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.18 - 2027.01.17",
-   "date": "2026-12-18",
-   "date_end": "2027-01-17",
-   "status": "",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958143d6b8119bf7048fcf93e7617a127b.jpg?imageMogr2/thumbnail/2667x3556%3E",
-   "price": "99-119",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/523898",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/523898"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
    "id": "511648",
    "source": "格瓦拉",
    "kind": "展览",
@@ -11748,6 +11798,32 @@
    "is_new": false
   },
   {
+   "id": "523898",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "行迹·《命运-冠位指定》终章特展贩售礼包",
+   "venue": "上海静安大悦城(西藏北路198号)",
+   "shop": "上海静安大悦城",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.18 - 2027.01.17",
+   "date": "2026-12-18",
+   "date_end": "2027-01-17",
+   "status": "",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958143d6b8119bf7048fcf93e7617a127b.jpg?imageMogr2/thumbnail/2667x3556%3E",
+   "price": "99-119",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/523898",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/523898"
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
    "id": "384912",
    "source": "格瓦拉",
    "kind": "展览",
@@ -11771,6 +11847,32 @@
     }
    ],
    "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "525544",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "同行：劳伦斯与中国当代艺术1996-2026",
+   "venue": "落英缤纷艺术中心-合境(上海市奉贤区树桓路350号)",
+   "shop": "落英缤纷艺术中心-合境",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.21 - 2027.01.31",
+   "date": "2026-12-21",
+   "date_end": "2027-01-31",
+   "status": "去购票",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429581414d05172a93de2ff77feedeabfc9a.jpg?imageMogr2/thumbnail/1240x1754%3E",
+   "price": "0",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525544",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525544"
+    }
+   ],
+   "first_seen": "2026-12-14",
    "is_new": false
   },
   {
@@ -11927,6 +12029,58 @@
     }
    ],
    "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "525178",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "林间乐园：此刻即永恒  A Temporary Paradise: The Ephemeral Nature of Being",
+   "venue": "落英缤纷艺术中心(树桓路350号)",
+   "shop": "落英缤纷艺术中心",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.21 - 2027.05.16",
+   "date": "2026-12-21",
+   "date_end": "2027-05-16",
+   "status": "",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e4295814ea48d3e3278b07a6a48defa1fe362.jpg?imageMogr2/thumbnail/1280x1837%3E",
+   "price": "27.9-58",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525178",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525178"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "id": "521737",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "金桥日月光周年庆·妖漫动漫游戏展",
+   "venue": "金桥日月光中心-第八十六届妖漫动漫展(金高路1256号金桥日月光)",
+   "shop": "金桥日月光中心-第八十六届妖漫动漫展",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.19 13:00 周六",
+   "date": "2026-12-19",
+   "date_end": "2026-12-19",
+   "status": "",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429585c8b05c2d8180511cd3fcf7c42fd4ec.jpg?imageMogr2/thumbnail/600x800%3E",
+   "price": "9.9",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/521737",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/521737"
+    }
+   ],
+   "first_seen": "2026-11-27",
    "is_new": false
   },
   {
@@ -12090,32 +12244,6 @@
    "is_new": false
   },
   {
-   "id": "521737",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "金桥日月光周年庆·妖漫动漫游戏展",
-   "venue": "金桥日月光中心-第八十六届妖漫动漫展(金高路1256号金桥日月光)",
-   "shop": "金桥日月光中心-第八十六届妖漫动漫展",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.19 13:00 周六",
-   "date": "2026-12-19",
-   "date_end": "2026-12-19",
-   "status": "",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429585c8b05c2d8180511cd3fcf7c42fd4ec.jpg?imageMogr2/thumbnail/600x800%3E",
-   "price": "9.9",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/521737",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/521737"
-    }
-   ],
-   "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
    "id": "519737",
    "source": "格瓦拉",
    "kind": "展览",
@@ -12165,32 +12293,6 @@
     }
    ],
    "first_seen": "2026-10-23",
-   "is_new": false
-  },
-  {
-   "id": "506649",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "Paradox Museum悖论博物馆",
-   "venue": "Paradox Museum悖论博物馆(南京东路123号外滩中央广场内（鹅岛旁）)",
-   "shop": "Paradox Museum悖论博物馆",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.09.11 - 2026.12.31",
-   "date": "2026-09-11",
-   "date_end": "2026-12-31",
-   "status": "",
-   "poster": "https://p0.meituan.net/myvideodistribute/e7167119caddc9aab81003903fa108a4677615.png",
-   "price": "68-238",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/506649",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/506649"
-    }
-   ],
-   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -12269,32 +12371,6 @@
     }
    ],
    "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
-   "id": "525544",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "同行：劳伦斯与中国当代艺术1996-2026",
-   "venue": "落英缤纷艺术中心-合境(上海市奉贤区树桓路350号)",
-   "shop": "落英缤纷艺术中心-合境",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.21 - 2027.01.31",
-   "date": "2026-12-21",
-   "date_end": "2027-01-31",
-   "status": "去购票",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429581414d05172a93de2ff77feedeabfc9a.jpg?imageMogr2/thumbnail/1240x1754%3E",
-   "price": "0",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/525544",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/525544"
-    }
-   ],
-   "first_seen": "2026-12-14",
    "is_new": false
   },
   {
@@ -12399,6 +12475,32 @@
     }
    ],
    "first_seen": "2026-11-20",
+   "is_new": false
+  },
+  {
+   "id": "518592",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "黄静瑶“落差” Fotografiska影像艺术中心 | 单日全馆展览通票",
+   "venue": "Fotografiska影像艺术中心单日通票(光复路127号)",
+   "shop": "Fotografiska影像艺术中心单日通票",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.10 - 2027.01.11",
+   "date": "2026-12-10",
+   "date_end": "2027-01-11",
+   "status": "",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429585c6e3e32b24ebf885799c82dbe382e0.jpg?imageMogr2/thumbnail/1020x1360%3E",
+   "price": "50-100",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/518592",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/518592"
+    }
+   ],
+   "first_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -12948,6 +13050,32 @@
    "is_new": false
   },
   {
+   "id": "525891",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "巧克力咖啡展",
+   "venue": "开元地中海商业广场(新松江路925弄)",
+   "shop": "开元地中海商业广场",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.24 - 12.27",
+   "date": "2026-12-24",
+   "date_end": "2026-12-27",
+   "status": "",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e4295814ea45c2b81919bf0122e7847855719.jpg?imageMogr2/thumbnail/2480x3307%3E",
+   "price": "9.9-50",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/525891",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/525891"
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "is_new": true
+  },
+  {
    "id": "525614",
    "source": "格瓦拉",
    "kind": "展览",
@@ -13072,32 +13200,6 @@
     {
      "source": "格瓦拉",
      "url": "https://show.maoyan.com/detail/525484"
-    }
-   ],
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
-   "id": "525178",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "林间乐园：此刻即永恒  A Temporary Paradise: The Ephemeral Nature of Being",
-   "venue": "落英缤纷艺术中心(树桓路350号)",
-   "shop": "落英缤纷艺术中心",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.21 - 2027.05.16",
-   "date": "2026-12-21",
-   "date_end": "2027-05-16",
-   "status": "",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958146e3e326e3878b1d214a832fb7f536.png?imageMogr2/thumbnail/387x556%3E",
-   "price": "27.9-58",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/525178",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/525178"
     }
    ],
    "first_seen": "2026-12-14",
@@ -13494,32 +13596,6 @@
    "is_new": false
   },
   {
-   "id": "518592",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "黄静瑶“落差” Fotografiska影像艺术中心 | 单日全馆展览通票",
-   "venue": "Fotografiska影像艺术中心单日通票(光复路127号)",
-   "shop": "Fotografiska影像艺术中心单日通票",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.10 - 2027.01.11",
-   "date": "2026-12-10",
-   "date_end": "2027-01-11",
-   "status": "",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429585c6e3e32b24ebf885799c82dbe382e0.jpg?imageMogr2/thumbnail/1020x1360%3E",
-   "price": "50-100",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/518592",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/518592"
-    }
-   ],
-   "first_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
    "id": "517914",
    "source": "格瓦拉",
    "kind": "展览",
@@ -13881,6 +13957,32 @@
     }
    ],
    "first_seen": "2026-10-13",
+   "is_new": false
+  },
+  {
+   "id": "506649",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "Paradox Museum悖论博物馆",
+   "venue": "Paradox Museum悖论博物馆(南京东路123号外滩中央广场内（鹅岛旁）)",
+   "shop": "Paradox Museum悖论博物馆",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.09.11 - 2026.12.31",
+   "date": "2026-09-11",
+   "date_end": "2026-12-31",
+   "status": "",
+   "poster": "https://p0.meituan.net/myvideodistribute/e7167119caddc9aab81003903fa108a4677615.png",
+   "price": "68-238",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/506649",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/506649"
+    }
+   ],
+   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -15452,12 +15554,12 @@
    "shop": "VR展·罗马斗兽场·大空间VR沉浸体验",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.07.01 - 2026.12.31",
+   "date_text": "2026.07.01 - 2027.01.03",
    "date": "2026-07-01",
-   "date_end": "2026-12-31",
+   "date_end": "2027-01-03",
    "status": "去购票",
    "poster": "https://p0.meituan.net/myvideodistribute/f68aa3952ebf101dea5ae90c2b440bba559060.jpg",
-   "price": "79-238",
+   "price": "70-238",
    "tags": [],
    "url": "https://show.maoyan.com/detail/490669",
    "links": [
@@ -15496,32 +15598,6 @@
    "is_new": false
   },
   {
-   "id": "518740",
-   "source": "格瓦拉",
-   "kind": "展览",
-   "title": "《三体：红岸回响》沉浸式VR探索体验",
-   "venue": "三体·红岸回响沉浸式展(下沙街道海达南路783号金沙步行街3号楼金沙幻境XR空间站)",
-   "shop": "三体·红岸回响沉浸式展",
-   "place": "",
-   "city": "杭州",
-   "date_text": "2026.11.20 - 2027.08.31",
-   "date": "2026-11-20",
-   "date_end": "2027-08-31",
-   "status": "",
-   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429585c5c214db24e051160d20a4e4c27814.png?imageMogr2/thumbnail/670x898%3E",
-   "price": "98",
-   "tags": [],
-   "url": "https://show.maoyan.com/detail/518740",
-   "links": [
-    {
-     "source": "格瓦拉",
-     "url": "https://show.maoyan.com/detail/518740"
-    }
-   ],
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
    "id": "516727",
    "source": "格瓦拉",
    "kind": "展览",
@@ -15548,6 +15624,32 @@
    "is_new": false
   },
   {
+   "id": "518740",
+   "source": "格瓦拉",
+   "kind": "展览",
+   "title": "《三体：红岸回响》沉浸式VR探索体验",
+   "venue": "三体·红岸回响沉浸式展(下沙街道海达南路783号金沙步行街3号楼金沙幻境XR空间站)",
+   "shop": "三体·红岸回响沉浸式展",
+   "place": "",
+   "city": "杭州",
+   "date_text": "2026.11.20 - 2027.08.31",
+   "date": "2026-11-20",
+   "date_end": "2027-08-31",
+   "status": "",
+   "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e429585c5c214db24e051160d20a4e4c27814.png?imageMogr2/thumbnail/670x898%3E",
+   "price": "98",
+   "tags": [],
+   "url": "https://show.maoyan.com/detail/518740",
+   "links": [
+    {
+     "source": "格瓦拉",
+     "url": "https://show.maoyan.com/detail/518740"
+    }
+   ],
+   "first_seen": "2026-11-28",
+   "is_new": false
+  },
+  {
    "id": "458435",
    "source": "格瓦拉",
    "kind": "展览",
@@ -15556,9 +15658,9 @@
    "shop": "《小王子：星旅奇遇》大空间XR沉浸体验",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.01.29 - 2026.12.31",
+   "date_text": "2026.01.29 - 2027.01.03",
    "date": "2026-01-29",
-   "date_end": "2026-12-31",
+   "date_end": "2027-01-03",
    "status": "去购票",
    "poster": "https://p1.meituan.net/myvideodistribute/a7801f36cc5acc5068909e0c216fde0d144405.jpg",
    "price": "108-298",
@@ -15950,12 +16052,12 @@
    "shop": "《凡尔赛：太阳王的失落花园》大空间VR沉浸体验",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.01.29 - 2026.12.31",
+   "date_text": "2026.01.29 - 2027.01.03",
    "date": "2026-01-29",
-   "date_end": "2026-12-31",
+   "date_end": "2027-01-03",
    "status": "",
    "poster": "https://p1.meituan.net/myvideodistribute/1343a03441d19727ac3440ae4511bb2c180826.jpg",
-   "price": "98-238",
+   "price": "70-238",
    "tags": [],
    "url": "https://show.maoyan.com/detail/458449",
    "links": [
@@ -15976,12 +16078,12 @@
    "shop": "《泰坦尼克号·遗世回响》大空间VR沉浸体验",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.03.06 - 2026.12.31",
+   "date_text": "2026.03.06 - 2027.01.03",
    "date": "2026-03-06",
-   "date_end": "2026-12-31",
+   "date_end": "2027-01-03",
    "status": "去购票",
    "poster": "https://p0.meituan.net/myvideodistribute/5908a6d43396cb38ca009f1d9b15a6c5102617.jpg",
-   "price": "98-238",
+   "price": "70-238",
    "tags": [],
    "url": "https://show.maoyan.com/detail/458447",
    "links": [
@@ -16522,8 +16624,8 @@
    "shop": "百戏聚首·国宝归源-圆明园兽首暨海外回流文物特展",
    "place": "",
    "city": "苏州",
-   "date_text": "2026.12.15 - 2027.01.05",
-   "date": "2026-12-15",
+   "date_text": "2026.12.16 - 2027.01.05",
+   "date": "2026-12-16",
    "date_end": "2027-01-05",
    "status": "去购票",
    "poster": "https://p0.meituan.net/moviesh/e7c780d902a43926ccaa2134ad2ba283851924.jpg",
@@ -17053,7 +17155,7 @@
    "date_text": "2027.01.31 09:00 周日",
    "date": "2027-01-31",
    "date_end": "2027-01-31",
-   "status": "",
+   "status": "去购票",
    "poster": "https://p0.meituan.net/moviesh/626210c05badf9c3e9cb0db746a54d7054470.webp",
    "price": "58-138",
    "tags": [],
@@ -17280,14 +17382,14 @@
    "source": "格瓦拉",
    "kind": "展览",
    "title": "泰州·炽屿次元02动漫节",
-   "venue": "泰州医药高新区体育文创中心(泰州大道与陆家路交汇处西南侧)",
+   "venue": "泰州医药高新区体育文创中心(江苏省泰州市海陵区中国医药城匡时路1号泰州医药高新区体育文创中心)",
    "shop": "泰州医药高新区体育文创中心",
    "place": "",
    "city": "泰州",
    "date_text": "2027.01.30 09:00 周六",
    "date": "2027-01-30",
    "date_end": "2027-01-30",
-   "status": "",
+   "status": "去购票",
    "poster": "https://p0.meituan.net/moviesh/fa76d8d205d0a4fea6a73096432932fe84576.webp",
    "price": "60-98",
    "tags": [],
@@ -17299,7 +17401,7 @@
     }
    ],
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "522789",
@@ -17358,14 +17460,14 @@
    "source": "格瓦拉",
    "kind": "展览",
    "title": "建湖·首届喵KU次元盛典",
-   "venue": "中兴大酒店·展览售票(近湖街道兴建路与光荣巷交叉口西北60米)",
-   "shop": "中兴大酒店·展览售票",
+   "venue": "中兴大酒店(兴建东路店)(盐城市建湖县兴建路与光荣巷交叉口西北60米)",
+   "shop": "中兴大酒店(兴建东路店)",
    "place": "",
    "city": "盐城",
    "date_text": "2027.01.31 10:00 周日",
    "date": "2027-01-31",
    "date_end": "2027-01-31",
-   "status": "",
+   "status": "去购票",
    "poster": "https://p0.pipi.cn/mediaplus/show_business_static/e42958145c2e32c8be14dc114b68badd5a3a0.jpg?imageMogr2/thumbnail/961x1360%3E",
    "price": "40",
    "tags": [],
@@ -17510,34 +17612,6 @@
    "is_new": false
   },
   {
-   "id": "dm1077462156797",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
-   "venue": "上海新世界城11楼 E展空间(黄浦区南京西路2号-88号)",
-   "shop": "上海新世界城11楼 E展空间",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.15-2027.01.03",
-   "date": "2026-12-15",
-   "date_end": "2027-01-03",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01Jwox366ElaE1R7vI_!!4611686018427383646-2-item_pic.png",
-   "price": "79-359",
-   "tags": [
-    "潮流展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1077462156797",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1077462156797"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
    "id": "dm697891106161",
    "source": "大麦",
    "kind": "展览",
@@ -17566,6 +17640,62 @@
    "is_new": false
   },
   {
+   "id": "dm1105940611882",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "林间乐园：此刻即永恒",
+   "venue": "落英缤纷艺术中心-光场(上海市奉贤区树桓路350号)",
+   "shop": "落英缤纷艺术中心-光场",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.21-2027.05.16",
+   "date": "2026-12-21",
+   "date_end": "2027-05-16",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01lcU4TYjZ8fJ24P50_!!2251059038.jpg",
+   "price": "27.9-58",
+   "tags": [
+    "艺术展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1105940611882",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1105940611882"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "id": "dm1077462156797",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
+   "venue": "上海新世界城11楼 E展空间(黄浦区南京西路2号-88号)",
+   "shop": "上海新世界城11楼 E展空间",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.15-2027.01.03",
+   "date": "2026-12-15",
+   "date_end": "2027-01-03",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01Jwox366ElaE1R7vI_!!4611686018427383646-2-item_pic.png",
+   "price": "79-359",
+   "tags": [
+    "潮流展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1077462156797",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1077462156797"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
    "id": "dm1079492408099",
    "source": "大麦",
    "kind": "展览",
@@ -17574,9 +17704,9 @@
    "shop": "上海温室花园",
    "place": "",
    "city": "上海",
-   "date_text": "2026.12.15-2027.01.20",
+   "date_text": "2026.12.15-2027.01.29",
    "date": "2026-12-15",
-   "date_end": "2027-01-20",
+   "date_end": "2027-01-29",
    "status": "去购票",
    "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01xHptS0mdynK1pvXl_!!2251059038.jpg",
    "price": "49-187",
@@ -17762,34 +17892,6 @@
    "is_new": false
   },
   {
-   "id": "dm1076768217555",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "黄油小熊艺术展·全球首站【花砖街11号】800㎡治愈秘境",
-   "venue": "chi K11美术馆(上海市淮海中路300号上海K11购物艺术中心B3层)",
-   "shop": "chi K11美术馆",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.09.24-2027.01.24",
-   "date": "2026-09-24",
-   "date_end": "2027-01-24",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01F3q63oRMWFH24P4m_!!2251059038.jpg",
-   "price": "39-98",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1076768217555",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1076768217555"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
    "id": "dm1097667600532",
    "source": "大麦",
    "kind": "展览",
@@ -17902,34 +18004,6 @@
    "is_new": false
   },
   {
-   "id": "dm861119115832",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "“再构香港：何藩与沙龙一代” Fotografiska影像艺术中心通票 | 全馆通票",
-   "venue": "Fotografiska影像艺术中心(光复路127号)",
-   "shop": "Fotografiska影像艺术中心",
-   "place": "",
-   "city": "上海",
-   "date_text": "2025.11.11-2026.12.31",
-   "date": "2025-11-11",
-   "date_end": "2026-12-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01gFO5m4XqKzD24P4m_!!4611686018427383646-0-item_pic.jpg",
-   "price": "50-100",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=861119115832",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=861119115832"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
    "id": "dm1107622472541",
    "source": "大麦",
    "kind": "展览",
@@ -17970,7 +18044,7 @@
    "date": "2026-09-12",
    "date_end": "2026-12-31",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN013cIP7KVmarB24P4m_!!4611686018427383646-0-item_pic.jpg",
+   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01frCGkAHSgIL24P4m_!!4611686018427383646-0-item_pic.jpg",
    "price": "68-238",
    "tags": [
     "潮流展"
@@ -17980,6 +18054,62 @@
     {
      "source": "大麦",
      "url": "https://m.damai.cn/shows/item.html?id=1083045937147"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "dm861119115832",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "“再构香港：何藩与沙龙一代” Fotografiska影像艺术中心通票 | 全馆通票",
+   "venue": "Fotografiska影像艺术中心(光复路127号)",
+   "shop": "Fotografiska影像艺术中心",
+   "place": "",
+   "city": "上海",
+   "date_text": "2025.11.11-2026.12.31",
+   "date": "2025-11-11",
+   "date_end": "2026-12-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01gFO5m4XqKzD24P4m_!!4611686018427383646-0-item_pic.jpg",
+   "price": "50-100",
+   "tags": [
+    "艺术展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=861119115832",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=861119115832"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "dm931573281689",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "MixWorld 无象之境 VisionPro MR 特展【SK大厦店】",
+   "venue": "MixWorld 数字未来体验中心(上海市浦东新区友诚路149号SK大厦L101)",
+   "shop": "MixWorld 数字未来体验中心",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.03.27-2027.03.31",
+   "date": "2026-03-27",
+   "date_end": "2027-03-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01QBUsoP2GdSiESPjFv_!!2251059038.jpg",
+   "price": "9.9-428",
+   "tags": [
+    "潮流展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=931573281689",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=931573281689"
     }
    ],
    "first_seen": "2026-10-01",
@@ -18039,34 +18169,6 @@
     }
    ],
    "first_seen": "2026-11-26",
-   "is_new": false
-  },
-  {
-   "id": "dm931573281689",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "MixWorld 无象之境 VisionPro MR 特展【SK大厦店】",
-   "venue": "MixWorld 数字未来体验中心(上海市浦东新区友诚路149号SK大厦L101)",
-   "shop": "MixWorld 数字未来体验中心",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.03.27-2027.03.31",
-   "date": "2026-03-27",
-   "date_end": "2027-03-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01QBUsoP2GdSiESPjFv_!!2251059038.jpg",
-   "price": "9.9-428",
-   "tags": [
-    "潮流展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=931573281689",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=931573281689"
-    }
-   ],
-   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -18151,7 +18253,7 @@
     }
    ],
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dm744502493605",
@@ -18176,34 +18278,6 @@
     {
      "source": "大麦",
      "url": "https://m.damai.cn/shows/item.html?id=744502493605"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
-   "id": "dm869602451165",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "老洋房里的上海灵魂-- FEEL SHANGHAI静安别墅老洋房国际艺术展",
-   "venue": "SHANGHAI TIME 石库门洋房艺术空间(上海市静安区南京西路1025弄静安别墅)",
-   "shop": "SHANGHAI TIME 石库门洋房艺术空间",
-   "place": "",
-   "city": "上海",
-   "date_text": "2027.01.18-01.24",
-   "date": "2027-01-18",
-   "date_end": "2027-01-24",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01QG7KYK2GdSlaMQtdV_!!4611686018427383646-2-item_pic.png",
-   "price": "150-2180",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=869602451165",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=869602451165"
     }
    ],
    "first_seen": "2026-10-01",
@@ -18291,34 +18365,6 @@
     }
    ],
    "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "dm695914577395",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "上海震旦博物馆 常设展",
-   "venue": "震旦博物馆(上海市浦东陆家嘴富城路99号)",
-   "shop": "震旦博物馆",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.01.14-2027.12.31",
-   "date": "2026-01-14",
-   "date_end": "2027-12-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01QbTalqdn38J1KCeK_!!4611686018427383646-2-item_pic.png",
-   "price": "60",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=695914577395",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=695914577395"
-    }
-   ],
-   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -18434,6 +18480,34 @@
    "is_new": false
   },
   {
+   "id": "dm1008190168702",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "《浪浪山小妖怪：妖你同行》零想XR特展",
+   "venue": "零想XR沉浸式探索体验空间(EKA天物店)(金桥路535号EKA天物28幢零想XR沉浸式探索体验空间)",
+   "shop": "零想XR沉浸式探索体验空间(EKA天物店)",
+   "place": "",
+   "city": "上海",
+   "date_text": "2025.12.27-2026.12.31",
+   "date": "2025-12-27",
+   "date_end": "2026-12-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01FauEsz2GdSkwNGnbQ_!!2251059038.png",
+   "price": "78",
+   "tags": [
+    "展览活动"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1008190168702",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1008190168702"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
    "id": "dm972938990440",
    "source": "大麦",
    "kind": "展览",
@@ -18459,6 +18533,34 @@
     }
    ],
    "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "dm977913078272",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "沉浸式国风古装惊悚/幽默现场说书互动分享《大宋洗冤录》",
+   "venue": "戏剧工作坊黄浦馆(上海市黄浦区云南南路180号淮云大厦406)",
+   "shop": "戏剧工作坊黄浦馆",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.19 周六 19:30",
+   "date": "2026-12-19",
+   "date_end": "2026-12-19",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01ir2rOiPkuhB24P50_!!2251059038.jpg",
+   "price": "168",
+   "tags": [
+    "艺术展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=977913078272",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=977913078272"
+    }
+   ],
+   "first_seen": "2026-11-12",
    "is_new": false
   },
   {
@@ -18602,34 +18704,6 @@
    "is_new": false
   },
   {
-   "id": "dm960106082544",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "「消失的法老」胡夫金字塔沉浸式探索体验（兴业太古汇）",
-   "venue": "博新全宇宙The VERS沉浸式探索中心(静安区南京西路789号兴业太古汇LG2层LG216)",
-   "shop": "博新全宇宙The VERS沉浸式探索中心",
-   "place": "",
-   "city": "上海",
-   "date_text": "2025.08.18-2027.05.31",
-   "date": "2025-08-18",
-   "date_end": "2027-05-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01Rol8Ns2GdSiolUV5K_!!2251059038.png",
-   "price": "198-558",
-   "tags": [
-    "VR"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=960106082544",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=960106082544"
-    }
-   ],
-   "first_seen": "2026-11-05",
-   "is_new": false
-  },
-  {
    "id": "dm1062203816376",
    "source": "大麦",
    "kind": "展览",
@@ -18652,34 +18726,6 @@
     {
      "source": "大麦",
      "url": "https://m.damai.cn/shows/item.html?id=1062203816376"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
-   "id": "dm1078826085151",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "王者荣耀首部VR沉浸式互动剧《星海奇航：梦境救援》",
-   "venue": "零想XR沉浸式探索体验空间(EKA天物店)(金桥路535号EKA天物28幢零想XR沉浸式探索体验空间)",
-   "shop": "零想XR沉浸式探索体验空间(EKA天物店)",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.08.28-12.31",
-   "date": "2026-08-28",
-   "date_end": "2026-12-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01M8Y2hIgyfFF24P4m_!!4611686018427383646-2-item_pic.png",
-   "price": "128",
-   "tags": [
-    "展览活动"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1078826085151",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1078826085151"
     }
    ],
    "first_seen": "2026-10-01",
@@ -18714,28 +18760,112 @@
    "is_new": false
   },
   {
-   "id": "dm1008190168702",
+   "id": "dm1078826085151",
    "source": "大麦",
    "kind": "展览",
-   "title": "《浪浪山小妖怪：妖你同行》零想XR特展",
+   "title": "王者荣耀首部VR沉浸式互动剧《星海奇航：梦境救援》",
    "venue": "零想XR沉浸式探索体验空间(EKA天物店)(金桥路535号EKA天物28幢零想XR沉浸式探索体验空间)",
    "shop": "零想XR沉浸式探索体验空间(EKA天物店)",
    "place": "",
    "city": "上海",
-   "date_text": "2025.12.27-2026.12.31",
-   "date": "2025-12-27",
+   "date_text": "2026.08.28-12.31",
+   "date": "2026-08-28",
    "date_end": "2026-12-31",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01FauEsz2GdSkwNGnbQ_!!2251059038.png",
-   "price": "78",
+   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01M8Y2hIgyfFF24P4m_!!4611686018427383646-2-item_pic.png",
+   "price": "128",
    "tags": [
     "展览活动"
    ],
-   "url": "https://m.damai.cn/shows/item.html?id=1008190168702",
+   "url": "https://m.damai.cn/shows/item.html?id=1078826085151",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1008190168702"
+     "url": "https://m.damai.cn/shows/item.html?id=1078826085151"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "dm960106082544",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "「消失的法老」胡夫金字塔沉浸式探索体验（兴业太古汇）",
+   "venue": "博新全宇宙The VERS沉浸式探索中心(静安区南京西路789号兴业太古汇LG2层LG216)",
+   "shop": "博新全宇宙The VERS沉浸式探索中心",
+   "place": "",
+   "city": "上海",
+   "date_text": "2025.08.18-2027.05.31",
+   "date": "2025-08-18",
+   "date_end": "2027-05-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i3/2251059038/O1CN01Rol8Ns2GdSiolUV5K_!!2251059038.png",
+   "price": "198-558",
+   "tags": [
+    "VR"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=960106082544",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=960106082544"
+    }
+   ],
+   "first_seen": "2026-11-05",
+   "is_new": false
+  },
+  {
+   "id": "dm695914577395",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "上海震旦博物馆 常设展",
+   "venue": "震旦博物馆(上海市浦东陆家嘴富城路99号)",
+   "shop": "震旦博物馆",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.01.14-2027.12.31",
+   "date": "2026-01-14",
+   "date_end": "2027-12-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01QbTalqdn38J1KCeK_!!4611686018427383646-2-item_pic.png",
+   "price": "60",
+   "tags": [
+    "艺术展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=695914577395",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=695914577395"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "dm987325546651",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "《奇幻巴比伦》上海旗舰展",
+   "venue": "零想XR沉浸式探索体验空间(EKA天物店)(金桥路535号EKA天物28幢零想XR沉浸式探索体验空间)",
+   "shop": "零想XR沉浸式探索体验空间(EKA天物店)",
+   "place": "",
+   "city": "上海",
+   "date_text": "2025.10.22-2026.12.31",
+   "date": "2025-10-22",
+   "date_end": "2026-12-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01GHNIQG2GdSm1Vdv3e_!!4611686018427383646-2-item_pic.png",
+   "price": "118",
+   "tags": [
+    "展览活动"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=987325546651",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=987325546651"
     }
    ],
    "first_seen": "2026-10-01",
@@ -18770,28 +18900,28 @@
    "is_new": false
   },
   {
-   "id": "dm987325546651",
+   "id": "dm869602451165",
    "source": "大麦",
    "kind": "展览",
-   "title": "《奇幻巴比伦》上海旗舰展",
-   "venue": "零想XR沉浸式探索体验空间(EKA天物店)(金桥路535号EKA天物28幢零想XR沉浸式探索体验空间)",
-   "shop": "零想XR沉浸式探索体验空间(EKA天物店)",
+   "title": "老洋房里的上海灵魂-- FEEL SHANGHAI静安别墅老洋房国际艺术展",
+   "venue": "SHANGHAI TIME 石库门洋房艺术空间(上海市静安区南京西路1025弄静安别墅)",
+   "shop": "SHANGHAI TIME 石库门洋房艺术空间",
    "place": "",
    "city": "上海",
-   "date_text": "2025.10.22-2026.12.31",
-   "date": "2025-10-22",
-   "date_end": "2026-12-31",
+   "date_text": "2027.01.18-01.24",
+   "date": "2027-01-18",
+   "date_end": "2027-01-24",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01GHNIQG2GdSm1Vdv3e_!!4611686018427383646-2-item_pic.png",
-   "price": "118",
+   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01QG7KYK2GdSlaMQtdV_!!4611686018427383646-2-item_pic.png",
+   "price": "150-2180",
    "tags": [
-    "展览活动"
+    "艺术展"
    ],
-   "url": "https://m.damai.cn/shows/item.html?id=987325546651",
+   "url": "https://m.damai.cn/shows/item.html?id=869602451165",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=987325546651"
+     "url": "https://m.damai.cn/shows/item.html?id=869602451165"
     }
    ],
    "first_seen": "2026-10-01",
@@ -18826,34 +18956,6 @@
    "is_new": false
   },
   {
-   "id": "dm1002787842796",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "【上海】[永恒高迪：圣家堂回响]对话百年未竟的建筑经典",
-   "venue": "光域奇境(前滩大道131弄9号1层N1-108＆109单元（近耀体路＆江泳路口）)",
-   "shop": "光域奇境",
-   "place": "",
-   "city": "上海",
-   "date_text": "2025.12.16-2027.05.24",
-   "date": "2025-12-16",
-   "date_end": "2027-05-24",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01cuggnqmgKrB24P4m_!!4611686018427383646-0-item_pic.jpg",
-   "price": "80-209",
-   "tags": [
-    "潮流展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1002787842796",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1002787842796"
-    }
-   ],
-   "first_seen": "2026-10-01",
-   "is_new": false
-  },
-  {
    "id": "dm1006410481199",
    "source": "大麦",
    "kind": "展览",
@@ -18876,6 +18978,34 @@
     {
      "source": "大麦",
      "url": "https://m.damai.cn/shows/item.html?id=1006410481199"
+    }
+   ],
+   "first_seen": "2026-10-01",
+   "is_new": false
+  },
+  {
+   "id": "dm1002787842796",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "【上海】[永恒高迪：圣家堂回响]对话百年未竟的建筑经典",
+   "venue": "光域奇境(前滩大道131弄9号1层N1-108＆109单元（近耀体路＆江泳路口）)",
+   "shop": "光域奇境",
+   "place": "",
+   "city": "上海",
+   "date_text": "2025.12.16-2027.05.24",
+   "date": "2025-12-16",
+   "date_end": "2027-05-24",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01cuggnqmgKrB24P4m_!!4611686018427383646-0-item_pic.jpg",
+   "price": "80-209",
+   "tags": [
+    "潮流展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1002787842796",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1002787842796"
     }
    ],
    "first_seen": "2026-10-01",
@@ -18910,6 +19040,34 @@
    "is_new": false
   },
   {
+   "id": "dm977912378793",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "古风沉浸式戏腔歌曲互动体验/含戏服",
+   "venue": "戏剧工作坊黄浦馆(上海市黄浦区云南南路180号淮云大厦406)",
+   "shop": "戏剧工作坊黄浦馆",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.19 周六 15:00",
+   "date": "2026-12-19",
+   "date_end": "2026-12-19",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01ORIeAL2GdSnPhNSlQ_!!2251059038.jpg",
+   "price": "168",
+   "tags": [
+    "艺术展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=977912378793",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=977912378793"
+    }
+   ],
+   "first_seen": "2026-11-12",
+   "is_new": false
+  },
+  {
    "id": "dm1060806287320",
    "source": "大麦",
    "kind": "展览",
@@ -18936,6 +19094,34 @@
    ],
    "first_seen": "2026-10-01",
    "is_new": false
+  },
+  {
+   "id": "dm1105294702058",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "《海洋的邀请》沉浸式海洋科普影像展",
+   "venue": "御桥九六广场B1层42号空间(上海浦东御桥路999号御桥九六广场B1层42号空间（肯德基旁）)",
+   "shop": "御桥九六广场B1层42号空间",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.09-2027.02.28",
+   "date": "2026-12-09",
+   "date_end": "2027-02-28",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN015uz3iHGy3bC24P4m_!!2251059038.png",
+   "price": "9.9-19.9",
+   "tags": [
+    "艺术展"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1105294702058",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1105294702058"
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "is_new": true
   },
   {
    "id": "dm1086041863832",
@@ -18994,31 +19180,31 @@
    "is_new": false
   },
   {
-   "id": "dm1044967839998",
+   "id": "dm950058529191",
    "source": "大麦",
    "kind": "展览",
-   "title": "《荷尔蒙猎场》4小时沉浸式游戏团建+24人独立包场+专属NPC带队+全程游戏体验",
-   "venue": "荷尔蒙猎场-游戏剧场(上海市松江区永丰街道金玉路2号)",
-   "shop": "荷尔蒙猎场-游戏剧场",
+   "title": "「生命的纪元 Life Chronicles」沉浸式探索体验（兴业太古汇）",
+   "venue": "博新全宇宙The VERS沉浸式探索中心(静安区南京西路789号兴业太古汇LG2层LG216)",
+   "shop": "博新全宇宙The VERS沉浸式探索中心",
    "place": "",
    "city": "上海",
-   "date_text": "2026.04.24-12.31",
-   "date": "2026-04-24",
-   "date_end": "2026-12-31",
+   "date_text": "2025.07.10-2027.05.31",
+   "date": "2025-07-10",
+   "date_end": "2027-05-31",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01DzSrYA2GdSmJYLlZy_!!2251059038.png",
-   "price": "9999",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN013Amq2p2GdSiDQJAXt_!!2251059038.png",
+   "price": "198-558",
    "tags": [
-    "实景互动"
+    "VR"
    ],
-   "url": "https://m.damai.cn/shows/item.html?id=1044967839998",
+   "url": "https://m.damai.cn/shows/item.html?id=950058529191",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1044967839998"
+     "url": "https://m.damai.cn/shows/item.html?id=950058529191"
     }
    ],
-   "first_seen": "2026-10-01",
+   "first_seen": "2026-11-05",
    "is_new": false
   },
   {
@@ -19050,31 +19236,31 @@
    "is_new": false
   },
   {
-   "id": "dm950058529191",
+   "id": "dm1044967839998",
    "source": "大麦",
    "kind": "展览",
-   "title": "「生命的纪元 Life Chronicles」沉浸式探索体验（兴业太古汇）",
-   "venue": "博新全宇宙The VERS沉浸式探索中心(静安区南京西路789号兴业太古汇LG2层LG216)",
-   "shop": "博新全宇宙The VERS沉浸式探索中心",
+   "title": "《荷尔蒙猎场》4小时沉浸式游戏团建+24人独立包场+专属NPC带队+全程游戏体验",
+   "venue": "荷尔蒙猎场-游戏剧场(上海市松江区永丰街道金玉路2号)",
+   "shop": "荷尔蒙猎场-游戏剧场",
    "place": "",
    "city": "上海",
-   "date_text": "2025.07.10-2027.05.31",
-   "date": "2025-07-10",
-   "date_end": "2027-05-31",
+   "date_text": "2026.04.24-12.31",
+   "date": "2026-04-24",
+   "date_end": "2026-12-31",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i1/2251059038/O1CN013Amq2p2GdSiDQJAXt_!!2251059038.png",
-   "price": "198-558",
+   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01DzSrYA2GdSmJYLlZy_!!2251059038.png",
+   "price": "9999",
    "tags": [
-    "VR"
+    "实景互动"
    ],
-   "url": "https://m.damai.cn/shows/item.html?id=950058529191",
+   "url": "https://m.damai.cn/shows/item.html?id=1044967839998",
    "links": [
     {
      "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=950058529191"
+     "url": "https://m.damai.cn/shows/item.html?id=1044967839998"
     }
    ],
-   "first_seen": "2026-11-05",
+   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -19286,7 +19472,7 @@
    "date": "2026-12-18",
    "date_end": "2026-12-18",
    "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01EsWrQ9ENNhJ2D5cT_!!4611686018427383646-2-item_pic.png",
+   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN018XV2EVgEcJL2D5cT_!!4611686018427383646-2-item_pic.png",
    "price": "188",
    "tags": [
     "展览活动"
@@ -19299,91 +19485,35 @@
     }
    ],
    "first_seen": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "id": "dm1002081295275",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "中国音数协游戏博物馆 常设展门票",
+   "venue": "中国音数协游戏博物馆(桂箐路65号新研大厦B座3层)",
+   "shop": "中国音数协游戏博物馆",
+   "place": "",
+   "city": "上海",
+   "date_text": "2026.12.16-12.27",
+   "date": "2026-12-16",
+   "date_end": "2026-12-27",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN012hZznzYuBhB21lAi_!!4611686018427383646-0-item_pic.jpg",
+   "price": "19-88",
+   "tags": [
+    "展览展会"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1002081295275",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1002081295275"
+    }
+   ],
+   "first_seen": "2026-12-15",
    "is_new": true
-  },
-  {
-   "id": "dm1105940611882",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "林间乐园：此刻即永恒",
-   "venue": "落英缤纷艺术中心-光场(上海市奉贤区树桓路350号)",
-   "shop": "落英缤纷艺术中心-光场",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.21-2027.05.16",
-   "date": "2026-12-21",
-   "date_end": "2027-05-16",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01Z6S2ay70VyC24P50_!!4611686018427383646-0-item_pic.jpg",
-   "price": "27.9-58",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1105940611882",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1105940611882"
-    }
-   ],
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
-   "id": "dm977913078272",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "沉浸式国风古装惊悚/幽默现场说书互动分享《大宋洗冤录》",
-   "venue": "戏剧工作坊黄浦馆(上海市黄浦区云南南路180号淮云大厦406)",
-   "shop": "戏剧工作坊黄浦馆",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.19 周六 19:30",
-   "date": "2026-12-19",
-   "date_end": "2026-12-19",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i2/2251059038/O1CN01ir2rOiPkuhB24P50_!!2251059038.jpg",
-   "price": "168",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=977913078272",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=977913078272"
-    }
-   ],
-   "first_seen": "2026-11-12",
-   "is_new": false
-  },
-  {
-   "id": "dm977912378793",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "古风沉浸式戏腔歌曲互动体验/含戏服",
-   "venue": "戏剧工作坊黄浦馆(上海市黄浦区云南南路180号淮云大厦406)",
-   "shop": "戏剧工作坊黄浦馆",
-   "place": "",
-   "city": "上海",
-   "date_text": "2026.12.19 周六 15:00",
-   "date": "2026-12-19",
-   "date_end": "2026-12-19",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/https://img.alicdn.com/imgextra/i4/2251059038/O1CN01ORIeAL2GdSnPhNSlQ_!!2251059038.jpg",
-   "price": "168",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=977912378793",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=977912378793"
-    }
-   ],
-   "first_seen": "2026-11-12",
-   "is_new": false
   },
   {
    "id": "dm1101512234377",
@@ -19467,34 +19597,6 @@
     }
    ],
    "first_seen": "2026-12-06",
-   "is_new": false
-  },
-  {
-   "id": "dm1008148239075",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "艺创润物定格小屋",
-   "venue": "润物定格小屋(创意路1号艺创小镇·凤凰创意国际A4-1-105润物定格小屋)",
-   "shop": "润物定格小屋",
-   "place": "",
-   "city": "杭州",
-   "date_text": "2026.01.04-12.15",
-   "date": "2026-01-04",
-   "date_end": "2026-12-15",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN018RdFZH2GdSl3xBSrQ_!!4611686018427383646-0-item_pic.jpg",
-   "price": "9.9-19.9",
-   "tags": [
-    "艺术展"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1008148239075",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1008148239075"
-    }
-   ],
-   "first_seen": "2026-10-01",
    "is_new": false
   },
   {
@@ -19618,8 +19720,8 @@
    "shop": "杭州市具身智能展示与应用推广中心",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.12.15-12.22",
-   "date": "2026-12-15",
+   "date_text": "2026.12.16-12.22",
+   "date": "2026-12-16",
    "date_end": "2026-12-22",
    "status": "去购票",
    "poster": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01bAMnXAymVUJ0lCrj_!!4611686018427383646-2-item_pic.png",
@@ -19898,8 +20000,8 @@
    "shop": "杭州市具身智能展示与应用推广中心",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.12.15-12.22",
-   "date": "2026-12-15",
+   "date_text": "2026.12.16-12.22",
+   "date": "2026-12-16",
    "date_end": "2026-12-22",
    "status": "去购票",
    "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01zrNi29hYE8G0lCrj_!!4611686018427383646-2-item_pic.png",
@@ -20066,8 +20168,8 @@
    "shop": "杭州市具身智能展示与应用推广中心",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.12.15-12.22",
-   "date": "2026-12-15",
+   "date_text": "2026.12.16-12.22",
+   "date": "2026-12-16",
    "date_end": "2026-12-22",
    "status": "去购票",
    "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN015boGyDsFoeC0lCrj_!!4611686018427383646-2-item_pic.png",
@@ -20094,8 +20196,8 @@
    "shop": "杭州市具身智能展示与应用推广中心",
    "place": "",
    "city": "杭州",
-   "date_text": "2026.12.15-12.22",
-   "date": "2026-12-15",
+   "date_text": "2026.12.16-12.22",
+   "date": "2026-12-16",
    "date_end": "2026-12-22",
    "status": "去购票",
    "poster": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01YVYOfY5WmED0lCrj_!!4611686018427383646-2-item_pic.png",
@@ -20394,34 +20496,6 @@
    "is_new": false
   },
   {
-   "id": "dm1095207334404",
-   "source": "大麦",
-   "kind": "展览",
-   "title": "《梦江南·忆姑苏》曾旺作品画展",
-   "venue": "卓美术馆x过云楼(江苏省苏州市姑苏区干将西路2号过云楼)",
-   "shop": "卓美术馆x过云楼",
-   "place": "",
-   "city": "苏州",
-   "date_text": "2026.10.31-12.31",
-   "date": "2026-10-31",
-   "date_end": "2026-12-31",
-   "status": "去购票",
-   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01b9dhKFKQClF1wyaA_!!4611686018427383646-0-item_pic.jpg",
-   "price": "19.9-29.9",
-   "tags": [
-    "展览活动"
-   ],
-   "url": "https://m.damai.cn/shows/item.html?id=1095207334404",
-   "links": [
-    {
-     "source": "大麦",
-     "url": "https://m.damai.cn/shows/item.html?id=1095207334404"
-    }
-   ],
-   "first_seen": "2026-11-01",
-   "is_new": false
-  },
-  {
    "id": "dm1101830850461",
    "source": "大麦",
    "kind": "展览",
@@ -20447,6 +20521,34 @@
     }
    ],
    "first_seen": "2026-11-25",
+   "is_new": false
+  },
+  {
+   "id": "dm1095207334404",
+   "source": "大麦",
+   "kind": "展览",
+   "title": "《梦江南·忆姑苏》曾旺作品画展",
+   "venue": "卓美术馆x过云楼(江苏省苏州市姑苏区干将西路2号过云楼)",
+   "shop": "卓美术馆x过云楼",
+   "place": "",
+   "city": "苏州",
+   "date_text": "2026.10.31-12.31",
+   "date": "2026-10-31",
+   "date_end": "2026-12-31",
+   "status": "去购票",
+   "poster": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01b9dhKFKQClF1wyaA_!!4611686018427383646-0-item_pic.jpg",
+   "price": "19.9-29.9",
+   "tags": [
+    "展览活动"
+   ],
+   "url": "https://m.damai.cn/shows/item.html?id=1095207334404",
+   "links": [
+    {
+     "source": "大麦",
+     "url": "https://m.damai.cn/shows/item.html?id=1095207334404"
+    }
+   ],
+   "first_seen": "2026-11-01",
    "is_new": false
   },
   {
